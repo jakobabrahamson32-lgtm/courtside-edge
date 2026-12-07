@@ -1,146 +1,4 @@
 Player,Team,Stat,MarketKey,Line,GameStartsAt
-C.J. Stroud + Mason Rudolph,,player_pass_yards_combo,player_pass_yards_combo,377.5,2026-12-06T20:20:00.000-05:00
-David Montgomery + Jaylen Warren,,player_rush_yards_combo,player_rush_yards_combo,102.5,2026-12-06T20:20:00.000-05:00
-Ka'imi Fairbairn + Chris Boswell,,player_fg_made_combo,player_fg_made_combo,3.5,2026-12-06T20:20:00.000-05:00
-Ka'imi Fairbairn + Chris Boswell,,player_field_goal_yards_combo,player_field_goal_yards_combo,136.5,2026-12-06T20:20:00.000-05:00
-Kai Kroeger + Cameron Johnston,,player_punts_combo,player_punts_combo,9.5,2026-12-06T20:20:00.000-05:00
-Alex Highsmith,,player_sacks,player_sacks,0.25,2026-12-07T01:21:00Z
-C.J. Stroud,,player_completion_percentage,player_completion_percentage,56.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_completion_percentage,player_completion_percentage,58.20000076293945,2026-12-07T01:21:00Z
-C.J. Stroud,,player_completions_in_first_10_pass_attempts,player_completions_in_first_10_pass_attempts,5.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_consecutive_pass_completions,player_consecutive_pass_completions,5.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_fantasy_points,player_fantasy_points,14.0,2026-12-07T01:21:00Z
-C.J. Stroud,,player_int,player_int,0.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_longest_completion,player_longest_completion,33.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_longest_rush,player_longest_rush,8.5,2026-12-07T01:21:00Z
-C.J. Stroud,,Passing Attempts,player_pass_attempts,33.5,2026-12-07T01:21:00Z
-C.J. Stroud,,Passing Completions,player_pass_completions,19.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_pass_plus_rush_yds,player_pass_plus_rush_yds,234.5,2026-12-07T01:21:00Z
-C.J. Stroud,,Passing Yards,player_pass_yds,215.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_passer_rating,player_passer_rating,84.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_rush_yards,player_rush_yards,12.5,2026-12-07T01:21:00Z
-C.J. Stroud,,player_sacks_taken,player_sacks_taken,2.5,2026-12-07T01:21:00Z
-Cameron Johnston,,player_punts,player_punts,5.0,2026-12-07T01:21:00Z
-Chris Boswell,,player_fantasy_points,player_fantasy_points,8.0,2026-12-07T01:21:00Z
-Chris Boswell,,player_kicking_points,player_kicking_points,6.5,2026-12-07T01:21:00Z
-DK Metcalf,,player_fantasy_points,player_fantasy_points,7.0,2026-12-07T01:21:00Z
-DK Metcalf,,player_longest_reception,player_longest_reception,18.5,2026-12-07T01:21:00Z
-DK Metcalf,,player_rec_targets,player_rec_targets,4.5,2026-12-07T01:21:00Z
-DK Metcalf,,Receiving Yards,player_receiving_yards,31.5,2026-12-07T01:21:00Z
-DK Metcalf,,Receptions,player_receptions,2.5,2026-12-07T01:21:00Z
-DK Metcalf,,player_yards_on_first_reception,player_yards_on_first_reception,10.5,2026-12-07T01:21:00Z
-Dalton Schultz,,player_fantasy_points,player_fantasy_points,6.0,2026-12-07T01:21:00Z
-Dalton Schultz,,player_longest_reception,player_longest_reception,13.5,2026-12-07T01:21:00Z
-Dalton Schultz,,player_rec_targets,player_rec_targets,3.5,2026-12-07T01:21:00Z
-Dalton Schultz,,Receiving Yards,player_receiving_yards,23.5,2026-12-07T01:21:00Z
-Dalton Schultz,,Receptions,player_receptions,2.5,2026-12-07T01:21:00Z
-Dalton Schultz,,player_yards_on_first_reception,player_yards_on_first_reception,8.5,2026-12-07T01:21:00Z
-Darnell Washington,,player_fantasy_points,player_fantasy_points,4.0,2026-12-07T01:21:00Z
-Darnell Washington,,player_longest_reception,player_longest_reception,10.5,2026-12-07T01:21:00Z
-Darnell Washington,,player_rec_targets,player_rec_targets,2.5,2026-12-07T01:21:00Z
-Darnell Washington,,Receiving Yards,player_receiving_yards,13.5,2026-12-07T01:21:00Z
-David Montgomery,,player_fantasy_points,player_fantasy_points,9.0,2026-12-07T01:21:00Z
-David Montgomery,,player_longest_reception,player_longest_reception,7.5,2026-12-07T01:21:00Z
-David Montgomery,,player_longest_rush,player_longest_rush,9.5,2026-12-07T01:21:00Z
-David Montgomery,,Receiving Yards,player_receiving_yards,9.5,2026-12-07T01:21:00Z
-David Montgomery,,Receptions,player_receptions,1.5,2026-12-07T01:21:00Z
-David Montgomery,,Rushing Attempts,player_rush_attempts,13.5,2026-12-07T01:21:00Z
-David Montgomery,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,53.5,2026-12-07T01:21:00Z
-David Montgomery,,player_rush_yards,player_rush_yards,39.5,2026-12-07T01:21:00Z
-David Montgomery,,player_rush_yards_in_first_5_attempts,player_rush_yards_in_first_5_attempts,15.5,2026-12-07T01:21:00Z
-David Montgomery,,player_rush_yards_per_carry,player_rush_yards_per_carry,3.0,2026-12-07T01:21:00Z
-Daylen Everette,,player_tackles_plus_ast,player_tackles_plus_ast,4.5,2026-12-07T01:21:00Z
-Germie Bernard,,player_fantasy_points,player_fantasy_points,6.0,2026-12-07T01:21:00Z
-Germie Bernard,,player_longest_reception,player_longest_reception,13.5,2026-12-07T01:21:00Z
-Germie Bernard,,player_rec_targets,player_rec_targets,4.5,2026-12-07T01:21:00Z
-Germie Bernard,,Receiving Yards,player_receiving_yards,23.5,2026-12-07T01:21:00Z
-Germie Bernard,,Receptions,player_receptions,2.5,2026-12-07T01:21:00Z
-Henry To'oTo'o,,player_tackles_plus_ast,player_tackles_plus_ast,6.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_fantasy_points,player_fantasy_points,13.0,2026-12-07T01:21:00Z
-Jaylen Warren,,player_longest_reception,player_longest_reception,10.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_longest_rush,player_longest_rush,14.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_rec_targets,player_rec_targets,3.0,2026-12-07T01:21:00Z
-Jaylen Warren,,Receiving Yards,player_receiving_yards,15.5,2026-12-07T01:21:00Z
-Jaylen Warren,,Receptions,player_receptions,2.5,2026-12-07T01:21:00Z
-Jaylen Warren,,Rushing Attempts,player_rush_attempts,16.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,82.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_rush_yards,player_rush_yards,62.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_rush_yards_in_first_5_attempts,player_rush_yards_in_first_5_attempts,18.5,2026-12-07T01:21:00Z
-Jaylen Warren,,player_rush_yards_per_carry,player_rush_yards_per_carry,3.799999952316284,2026-12-07T01:21:00Z
-Jaylen Warren,,player_yards_on_first_reception,player_yards_on_first_reception,4.5,2026-12-07T01:21:00Z
-Ka'imi Fairbairn,,player_fantasy_points,player_fantasy_points,8.5,2026-12-07T01:21:00Z
-Ka'imi Fairbairn,,player_kicking_points,player_kicking_points,7.0,2026-12-07T01:21:00Z
-Kai Kroeger,,player_punts,player_punts,5.0,2026-12-07T01:21:00Z
-Marvin Harrison Jr.,,player_fantasy_points,player_fantasy_points,5.0,2026-12-07T01:21:00Z
-Marvin Harrison Jr.,,player_longest_reception,player_longest_reception,15.5,2026-12-07T01:21:00Z
-Marvin Harrison Jr.,,player_longest_reception,player_longest_reception,17.5,2026-12-07T01:21:00Z
-Marvin Harrison Jr.,,Receiving Yards,player_receiving_yards,22.5,2026-12-07T01:21:00Z
-Marvin Harrison Jr.,,Receptions,player_receptions,2.0,2026-12-07T01:21:00Z
-Mason Rudolph,,player_completion_percentage,player_completion_percentage,62.29999923706055,2026-12-07T01:21:00Z
-Mason Rudolph,,player_completions_in_first_10_pass_attempts,player_completions_in_first_10_pass_attempts,6.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_consecutive_pass_completions,player_consecutive_pass_completions,5.0,2026-12-07T01:21:00Z
-Mason Rudolph,,player_fantasy_points,player_fantasy_points,9.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_longest_completion,player_longest_completion,32.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_longest_rush,player_longest_rush,4.5,2026-12-07T01:21:00Z
-Mason Rudolph,,Passing Attempts,player_pass_attempts,27.0,2026-12-07T01:21:00Z
-Mason Rudolph,,Passing Attempts,player_pass_attempts,27.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_pass_plus_rush_yds,player_pass_plus_rush_yds,165.5,2026-12-07T01:21:00Z
-Mason Rudolph,,Passing Yards,player_pass_yds,159.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_passer_rating,player_passer_rating,75.5,2026-12-07T01:21:00Z
-Mason Rudolph,,player_rush_yards,player_rush_yards,5.5,2026-12-07T01:21:00Z
-Michael Pittman Jr.,,player_fantasy_points,player_fantasy_points,4.0,2026-12-07T01:21:00Z
-Michael Pittman Jr.,,player_longest_reception,player_longest_reception,11.5,2026-12-07T01:21:00Z
-Michael Pittman Jr.,,player_rec_targets,player_rec_targets,2.5,2026-12-07T01:21:00Z
-Michael Pittman Jr.,,Receiving Yards,player_receiving_yards,15.5,2026-12-07T01:21:00Z
-Nico Collins,,player_fantasy_points,player_fantasy_points,12.0,2026-12-07T01:21:00Z
-Nico Collins,,player_longest_reception,player_longest_reception,22.5,2026-12-07T01:21:00Z
-Nico Collins,,player_rec_targets,player_rec_targets,7.0,2026-12-07T01:21:00Z
-Nico Collins,,Receiving Yards,player_receiving_yards,57.5,2026-12-07T01:21:00Z
-Nico Collins,,Receptions,player_receptions,4.5,2026-12-07T01:21:00Z
-Nico Collins,,player_yards_on_first_reception,player_yards_on_first_reception,10.5,2026-12-07T01:21:00Z
-Pat Freiermuth,,player_fantasy_points,player_fantasy_points,4.0,2026-12-07T01:21:00Z
-Pat Freiermuth,,player_longest_reception,player_longest_reception,10.5,2026-12-07T01:21:00Z
-Pat Freiermuth,,player_rec_targets,player_rec_targets,2.5,2026-12-07T01:21:00Z
-Pat Freiermuth,,Receiving Yards,player_receiving_yards,15.5,2026-12-07T01:21:00Z
-Payton Wilson,,player_tackles_plus_ast,player_tackles_plus_ast,8.5,2026-12-07T01:21:00Z
-Reed Blankenship,,player_tackles_plus_ast,player_tackles_plus_ast,6.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_fantasy_points,player_fantasy_points,8.0,2026-12-07T01:21:00Z
-Rico Dowdle,,player_longest_reception,player_longest_reception,7.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_longest_rush,player_longest_rush,11.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_rec_targets,player_rec_targets,2.0,2026-12-07T01:21:00Z
-Rico Dowdle,,Receiving Yards,player_receiving_yards,8.5,2026-12-07T01:21:00Z
-Rico Dowdle,,Rushing Attempts,player_rush_attempts,9.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,48.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_rush_yards,player_rush_yards,36.5,2026-12-07T01:21:00Z
-Rico Dowdle,,player_yards_on_first_rush_attempt,player_yards_on_first_rush_attempt,3.5,2026-12-07T01:21:00Z
-Roman Wilson,,player_fantasy_points,player_fantasy_points,1.5,2026-12-07T01:21:00Z
-Roman Wilson,,player_longest_reception,player_longest_reception,3.5,2026-12-07T01:21:00Z
-Roman Wilson,,player_longest_reception,player_longest_reception,4.5,2026-12-07T01:21:00Z
-Roman Wilson,,player_rec_targets,player_rec_targets,1.5,2026-12-07T01:21:00Z
-Roman Wilson,,Receiving Yards,player_receiving_yards,1.5,2026-12-07T01:21:00Z
-Roman Wilson,,Receiving Yards,player_receiving_yards,4.5,2026-12-07T01:21:00Z
-T.J. Watt,,player_sacks,player_sacks,0.5,2026-12-07T01:21:00Z
-Tank Dell,,player_fantasy_points,player_fantasy_points,7.0,2026-12-07T01:21:00Z
-Tank Dell,,player_longest_reception,player_longest_reception,18.5,2026-12-07T01:21:00Z
-Tank Dell,,player_rec_targets,player_rec_targets,5.0,2026-12-07T01:21:00Z
-Tank Dell,,Receiving Yards,player_receiving_yards,25.5,2026-12-07T01:21:00Z
-Tank Dell,,player_yards_on_first_reception,player_yards_on_first_reception,11.5,2026-12-07T01:21:00Z
-Will Anderson Jr.,,player_sacks,player_sacks,0.5,2026-12-07T01:21:00Z
-Woody Marks,,player_fantasy_points,player_fantasy_points,7.0,2026-12-07T01:21:00Z
-Woody Marks,,player_longest_reception,player_longest_reception,7.5,2026-12-07T01:21:00Z
-Woody Marks,,player_longest_rush,player_longest_rush,8.5,2026-12-07T01:21:00Z
-Woody Marks,,player_rec_targets,player_rec_targets,2.5,2026-12-07T01:21:00Z
-Woody Marks,,Receiving Yards,player_receiving_yards,10.5,2026-12-07T01:21:00Z
-Woody Marks,,Receptions,player_receptions,2.0,2026-12-07T01:21:00Z
-Woody Marks,,Rushing Attempts,player_rush_attempts,7.5,2026-12-07T01:21:00Z
-Woody Marks,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,39.5,2026-12-07T01:21:00Z
-Woody Marks,,player_rush_yards,player_rush_yards,24.5,2026-12-07T01:21:00Z
-Woody Marks,,player_yards_on_first_rush_attempt,player_yards_on_first_rush_attempt,3.5,2026-12-07T01:21:00Z
-Xavier Hutchinson,,player_fantasy_points,player_fantasy_points,6.0,2026-12-07T01:21:00Z
-Xavier Hutchinson,,player_longest_reception,player_longest_reception,13.5,2026-12-07T01:21:00Z
-Xavier Hutchinson,,player_rec_targets,player_rec_targets,5.0,2026-12-07T01:21:00Z
-Xavier Hutchinson,,Receiving Yards,player_receiving_yards,24.5,2026-12-07T01:21:00Z
-Xavier Hutchinson,,Receptions,player_receptions,2.5,2026-12-07T01:21:00Z
 Brandon Aubrey + Jason Myers,,player_fg_made_combo,player_fg_made_combo,3.5,2026-12-07T20:15:00.000-05:00
 Brandon Aubrey + Jason Myers,,player_field_goal_yards_combo,player_field_goal_yards_combo,126.5,2026-12-07T20:15:00.000-05:00
 Brandon Aubrey + Jason Myers,,player_kicking_points_combo,player_kicking_points_combo,15.5,2026-12-07T20:15:00.000-05:00
@@ -149,25 +7,26 @@ Brandon Aubrey + Jason Myers,,player_pat_made_combo,player_pat_made_combo,4.5,20
 Brandon Aubrey + Jason Myers,,player_shortest_fg_made_yds_combo,player_shortest_fg_made_yds_combo,26.5,2026-12-07T20:15:00.000-05:00
 Bryan Anger + Michael Dickson,,player_punts_combo,player_punts_combo,6.0,2026-12-07T20:15:00.000-05:00
 CeeDee Lamb + Jaxon Smith-Njigba,,player_receiving_yards_combo,player_receiving_yards_combo,197.5,2026-12-07T20:15:00.000-05:00
-Dak Prescott + Sam Darnold,,player_pass_yards_combo,player_pass_yards_combo,499.5,2026-12-07T20:15:00.000-05:00
+Dak Prescott + Sam Darnold,,player_pass_yards_combo,player_pass_yards_combo,500.5,2026-12-07T20:15:00.000-05:00
 Javonte Williams + Jaxon Smith-Njigba,,player_anytime_tds_combo,player_anytime_tds_combo,1.5,2026-12-07T20:15:00.000-05:00
 Javonte Williams + Zach Charbonnet,,player_rush_yards_combo,player_rush_yards_combo,137.5,2026-12-07T20:15:00.000-05:00
 AJ Barner,,player_fantasy_points,player_fantasy_points,7.5,2026-12-08T01:15:00Z
 AJ Barner,,player_longest_reception,player_longest_reception,11.5,2026-12-08T01:15:00Z
-AJ Barner,,player_rec_targets,player_rec_targets,4.0,2026-12-08T01:15:00Z
+AJ Barner,,player_rec_targets,player_rec_targets,4.5,2026-12-08T01:15:00Z
 AJ Barner,,Receiving Yards,player_receiving_yards,25.5,2026-12-08T01:15:00Z
 AJ Barner,,Receptions,player_receptions,3.0,2026-12-08T01:15:00Z
 Brandon Aubrey,,player_fantasy_points,player_fantasy_points,9.5,2026-12-08T01:15:00Z
 Brandon Aubrey,,player_kicking_points,player_kicking_points,7.5,2026-12-08T01:15:00Z
 Brevyn Spann-Ford,,player_longest_reception,player_longest_reception,8.5,2026-12-08T01:15:00Z
-Brevyn Spann-Ford,,Receiving Yards,player_receiving_yards,13.5,2026-12-08T01:15:00Z
-Bryan Anger,,player_punts,player_punts,3.0,2026-12-08T01:15:00Z
+Brevyn Spann-Ford,,Receiving Yards,player_receiving_yards,12.5,2026-12-08T01:15:00Z
+Bryan Anger,,player_punts,player_punts,3.5,2026-12-08T01:15:00Z
 Byron Murphy II,,player_tackles_plus_ast,player_tackles_plus_ast,3.5,2026-12-08T01:15:00Z
+CeeDee Lamb,,player_anytime_tds,player_anytime_tds,0.5,2026-12-08T01:15:00Z
 CeeDee Lamb,,player_fantasy_points,player_fantasy_points,18.0,2026-12-08T01:15:00Z
 CeeDee Lamb,,player_longest_reception,player_longest_reception,25.5,2026-12-08T01:15:00Z
 CeeDee Lamb,,player_rec_targets,player_rec_targets,11.0,2026-12-08T01:15:00Z
 CeeDee Lamb,,Receiving Yards,player_receiving_yards,82.5,2026-12-08T01:15:00Z
-CeeDee Lamb,,Receptions,player_receptions,7.0,2026-12-08T01:15:00Z
+CeeDee Lamb,,Receptions,player_receptions,7.5,2026-12-08T01:15:00Z
 CeeDee Lamb,,player_yards_on_first_reception,player_yards_on_first_reception,10.5,2026-12-08T01:15:00Z
 Cooper Kupp,,player_fantasy_points,player_fantasy_points,6.5,2026-12-08T01:15:00Z
 Cooper Kupp,,player_longest_reception,player_longest_reception,14.5,2026-12-08T01:15:00Z
@@ -175,7 +34,7 @@ Cooper Kupp,,player_rec_targets,player_rec_targets,3.5,2026-12-08T01:15:00Z
 Cooper Kupp,,Receiving Yards,player_receiving_yards,25.5,2026-12-08T01:15:00Z
 Cooper Kupp,,Receptions,player_receptions,2.5,2026-12-08T01:15:00Z
 Cooper Kupp,,player_yards_on_first_reception,player_yards_on_first_reception,9.5,2026-12-08T01:15:00Z
-Dak Prescott,,player_completion_percentage,player_completion_percentage,60.0,2026-12-08T01:15:00Z
+Dak Prescott,,player_completion_percentage,player_completion_percentage,62.70000076293945,2026-12-08T01:15:00Z
 Dak Prescott,,player_completions_in_first_10_pass_attempts,player_completions_in_first_10_pass_attempts,6.5,2026-12-08T01:15:00Z
 Dak Prescott,,player_consecutive_pass_completions,player_consecutive_pass_completions,6.0,2026-12-08T01:15:00Z
 Dak Prescott,,player_fantasy_points,player_fantasy_points,17.0,2026-12-08T01:15:00Z
@@ -185,16 +44,17 @@ Dak Prescott,,Passing Attempts,player_pass_attempts,37.0,2026-12-08T01:15:00Z
 Dak Prescott,,Passing Completions,player_pass_completions,23.0,2026-12-08T01:15:00Z
 Dak Prescott,,player_pass_plus_rush_yds,player_pass_plus_rush_yds,264.5,2026-12-08T01:15:00Z
 Dak Prescott,,Passing TDs,player_pass_tds,1.5,2026-12-08T01:15:00Z
-Dak Prescott,,Passing Yards,player_pass_yds,255.5,2026-12-08T01:15:00Z
+Dak Prescott,,Passing Yards,player_pass_yds,257.5,2026-12-08T01:15:00Z
 Dak Prescott,,player_passer_rating,player_passer_rating,87.5,2026-12-08T01:15:00Z
-Dak Prescott,,Rushing Attempts,player_rush_attempts,2.5,2026-12-08T01:15:00Z
 Dak Prescott,,player_rush_yards,player_rush_yards,7.5,2026-12-08T01:15:00Z
 Dak Prescott,,player_sacks_taken,player_sacks_taken,2.0,2026-12-08T01:15:00Z
 Drake Thomas,,player_tackles_plus_ast,player_tackles_plus_ast,5.5,2026-12-08T01:15:00Z
 Emanuel Wilson,,player_longest_rush,player_longest_rush,8.5,2026-12-08T01:15:00Z
-Emanuel Wilson,,player_rush_yards,player_rush_yards,19.5,2026-12-08T01:15:00Z
+Emanuel Wilson,,Receptions,player_receptions,0.5,2026-12-08T01:15:00Z
+Emanuel Wilson,,player_rush_yards,player_rush_yards,18.5,2026-12-08T01:15:00Z
 George Pickens,,player_fantasy_points,player_fantasy_points,13.5,2026-12-08T01:15:00Z
 George Pickens,,player_longest_reception,player_longest_reception,22.5,2026-12-08T01:15:00Z
+George Pickens,,player_longest_reception,player_longest_reception,23.5,2026-12-08T01:15:00Z
 George Pickens,,player_rec_targets,player_rec_targets,8.0,2026-12-08T01:15:00Z
 George Pickens,,Receiving Yards,player_receiving_yards,63.5,2026-12-08T01:15:00Z
 George Pickens,,Receptions,player_receptions,5.0,2026-12-08T01:15:00Z
@@ -202,8 +62,8 @@ George Pickens,,player_yards_on_first_reception,player_yards_on_first_reception,
 Jashaun Corbin,,player_longest_reception,player_longest_reception,0.5,2026-12-08T01:15:00Z
 Jashaun Corbin,,player_longest_rush,player_longest_rush,6.5,2026-12-08T01:15:00Z
 Jashaun Corbin,,Receiving Yards,player_receiving_yards,0.5,2026-12-08T01:15:00Z
-Jashaun Corbin,,Receptions,player_receptions,0.5,2026-12-08T01:15:00Z
-Jashaun Corbin,,player_rush_yards,player_rush_yards,11.5,2026-12-08T01:15:00Z
+Jashaun Corbin,,Rushing Attempts,player_rush_attempts,3.5,2026-12-08T01:15:00Z
+Jashaun Corbin,,player_rush_yards,player_rush_yards,9.5,2026-12-08T01:15:00Z
 Jason Myers,,player_fantasy_points,player_fantasy_points,9.5,2026-12-08T01:15:00Z
 Jason Myers,,player_kicking_points,player_kicking_points,9.0,2026-12-08T01:15:00Z
 Javonte Williams,,player_fantasy_points,player_fantasy_points,13.0,2026-12-08T01:15:00Z
@@ -212,53 +72,98 @@ Javonte Williams,,player_longest_rush,player_longest_rush,11.5,2026-12-08T01:15:
 Javonte Williams,,player_rec_targets,player_rec_targets,3.0,2026-12-08T01:15:00Z
 Javonte Williams,,Receiving Yards,player_receiving_yards,10.5,2026-12-08T01:15:00Z
 Javonte Williams,,Rushing Attempts,player_rush_attempts,16.5,2026-12-08T01:15:00Z
-Javonte Williams,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,73.5,2026-12-08T01:15:00Z
+Javonte Williams,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,75.5,2026-12-08T01:15:00Z
 Javonte Williams,,Rushing TDs,player_rush_tds,0.5,2026-12-08T01:15:00Z
-Javonte Williams,,player_rush_yards,player_rush_yards,57.5,2026-12-08T01:15:00Z
+Javonte Williams,,player_rush_yards,player_rush_yards,59.5,2026-12-08T01:15:00Z
 Javonte Williams,,player_rush_yards_in_first_5_attempts,player_rush_yards_in_first_5_attempts,17.5,2026-12-08T01:15:00Z
 Javonte Williams,,player_rush_yards_per_carry,player_rush_yards_per_carry,3.5,2026-12-08T01:15:00Z
 Javonte Williams,,player_yards_on_first_rush_attempt,player_yards_on_first_rush_attempt,3.5,2026-12-08T01:15:00Z
-Jaxon Smith-Njigba,,player_fantasy_points,player_fantasy_points,23.5,2026-12-08T01:15:00Z
+Jaxon Smith-Njigba,,player_fantasy_points,player_fantasy_points,24.0,2026-12-08T01:15:00Z
 Jaxon Smith-Njigba,,player_longest_reception,player_longest_reception,32.5,2026-12-08T01:15:00Z
+Jaxon Smith-Njigba,,player_longest_reception,player_longest_reception,33.5,2026-12-08T01:15:00Z
 Jaxon Smith-Njigba,,player_rec_targets,player_rec_targets,11.0,2026-12-08T01:15:00Z
-Jaxon Smith-Njigba,,Receiving Yards,player_receiving_yards,113.5,2026-12-08T01:15:00Z
+Jaxon Smith-Njigba,,Receiving Yards,player_receiving_yards,114.5,2026-12-08T01:15:00Z
 Jaxon Smith-Njigba,,Receptions,player_receptions,8.0,2026-12-08T01:15:00Z
 Jaxon Smith-Njigba,,player_yards_on_first_reception,player_yards_on_first_reception,11.5,2026-12-08T01:15:00Z
 Michael Dickson,,player_punts,player_punts,3.0,2026-12-08T01:15:00Z
 Rashid Shaheed,,player_fantasy_points,player_fantasy_points,6.0,2026-12-08T01:15:00Z
 Rashid Shaheed,,player_longest_reception,player_longest_reception,12.5,2026-12-08T01:15:00Z
 Rashid Shaheed,,player_rec_targets,player_rec_targets,3.5,2026-12-08T01:15:00Z
-Rashid Shaheed,,Receiving Yards,player_receiving_yards,22.5,2026-12-08T01:15:00Z
+Rashid Shaheed,,Receiving Yards,player_receiving_yards,21.5,2026-12-08T01:15:00Z
 Rashid Shaheed,,Receptions,player_receptions,2.0,2026-12-08T01:15:00Z
 Ryan Flournoy,,player_fantasy_points,player_fantasy_points,6.0,2026-12-08T01:15:00Z
+Ryan Flournoy,,player_longest_reception,player_longest_reception,13.5,2026-12-08T01:15:00Z
 Ryan Flournoy,,player_longest_reception,player_longest_reception,14.5,2026-12-08T01:15:00Z
 Ryan Flournoy,,player_rec_targets,player_rec_targets,3.5,2026-12-08T01:15:00Z
 Ryan Flournoy,,Receiving Yards,player_receiving_yards,25.5,2026-12-08T01:15:00Z
 Ryan Flournoy,,Receptions,player_receptions,2.5,2026-12-08T01:15:00Z
-Sam Darnold,,player_completion_percentage,player_completion_percentage,67.19999694824219,2026-12-08T01:15:00Z
+Sam Darnold,,player_completion_percentage,player_completion_percentage,69.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_completions_in_first_10_pass_attempts,player_completions_in_first_10_pass_attempts,6.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_consecutive_pass_completions,player_consecutive_pass_completions,6.0,2026-12-08T01:15:00Z
-Sam Darnold,,player_fantasy_points,player_fantasy_points,18.0,2026-12-08T01:15:00Z
+Sam Darnold,,player_fantasy_points,player_fantasy_points,18.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_int,player_int,0.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_longest_completion,player_longest_completion,38.5,2026-12-08T01:15:00Z
+Sam Darnold,,player_longest_completion,player_longest_completion,39.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_longest_rush,player_longest_rush,5.5,2026-12-08T01:15:00Z
-Sam Darnold,,Passing Attempts,player_pass_attempts,30.5,2026-12-08T01:15:00Z
+Sam Darnold,,Passing Attempts,player_pass_attempts,29.5,2026-12-08T01:15:00Z
 Sam Darnold,,Passing Completions,player_pass_completions,20.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_pass_plus_rush_yds,player_pass_plus_rush_yds,251.5,2026-12-08T01:15:00Z
 Sam Darnold,,Passing TDs,player_pass_tds,2.0,2026-12-08T01:15:00Z
 Sam Darnold,,Passing Yards,player_pass_yds,245.5,2026-12-08T01:15:00Z
 Sam Darnold,,player_passer_rating,player_passer_rating,102.5,2026-12-08T01:15:00Z
-Sam Darnold,,player_rush_yards,player_rush_yards,5.5,2026-12-08T01:15:00Z
+Sam Darnold,,player_rush_yards,player_rush_yards,6.5,2026-12-08T01:15:00Z
+Shemar James,,player_tackles_plus_ast,player_tackles_plus_ast,6.5,2026-12-08T01:15:00Z
 Tory Horton,,player_fantasy_points,player_fantasy_points,2.0,2026-12-08T01:15:00Z
 Tory Horton,,player_rec_targets,player_rec_targets,1.5,2026-12-08T01:15:00Z
 Tory Horton,,Receiving Yards,player_receiving_yards,3.5,2026-12-08T01:15:00Z
-Zach Charbonnet,,player_fantasy_points,player_fantasy_points,15.5,2026-12-08T01:15:00Z
+Zach Charbonnet,,player_fantasy_points,player_fantasy_points,16.0,2026-12-08T01:15:00Z
 Zach Charbonnet,,player_longest_reception,player_longest_reception,8.5,2026-12-08T01:15:00Z
 Zach Charbonnet,,player_longest_rush,player_longest_rush,17.5,2026-12-08T01:15:00Z
 Zach Charbonnet,,player_rec_targets,player_rec_targets,2.5,2026-12-08T01:15:00Z
 Zach Charbonnet,,Receiving Yards,player_receiving_yards,12.5,2026-12-08T01:15:00Z
 Zach Charbonnet,,Rushing Attempts,player_rush_attempts,19.0,2026-12-08T01:15:00Z
-Zach Charbonnet,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,97.5,2026-12-08T01:15:00Z
-Zach Charbonnet,,player_rush_yards,player_rush_yards,77.5,2026-12-08T01:15:00Z
+Zach Charbonnet,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,96.5,2026-12-08T01:15:00Z
+Zach Charbonnet,,player_rush_yards,player_rush_yards,78.5,2026-12-08T01:15:00Z
 Zach Charbonnet,,player_rush_yards_in_first_5_attempts,player_rush_yards_in_first_5_attempts,20.5,2026-12-08T01:15:00Z
+Zach Charbonnet,,player_rush_yards_per_carry,player_rush_yards_per_carry,4.0,2026-12-08T01:15:00Z
 Zach Charbonnet,,player_rush_yards_per_carry,player_rush_yards_per_carry,4.099999904632568,2026-12-08T01:15:00Z
+Jordan Mason + Rhamondre Stevenson,,player_rush_yards_combo,player_rush_yards_combo,106.5,2026-12-10T20:15:00.000-05:00
+Kirk Cousins + Tommy DeVito,,player_pass_yards_combo,player_pass_yards_combo,416.5,2026-12-10T20:15:00.000-05:00
+Aaron Jones Sr.,,player_longest_reception,player_longest_reception,7.5,2026-12-11T01:15:00Z
+Aaron Jones Sr.,,Receiving Yards,player_receiving_yards,8.5,2026-12-11T01:15:00Z
+Aaron Jones Sr.,,Rushing Attempts,player_rush_attempts,9.5,2026-12-11T01:15:00Z
+Aaron Jones Sr.,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,47.5,2026-12-11T01:15:00Z
+Aaron Jones Sr.,,player_rush_yards,player_rush_yards,34.5,2026-12-11T01:15:00Z
+Corey Kiner,,player_rush_yards,player_rush_yards,19.5,2026-12-11T01:15:00Z
+DeMario Douglas,,player_longest_reception,player_longest_reception,14.5,2026-12-11T01:15:00Z
+DeMario Douglas,,Receiving Yards,player_receiving_yards,29.5,2026-12-11T01:15:00Z
+Eli Raridon,,player_longest_reception,player_longest_reception,13.5,2026-12-11T01:15:00Z
+Eli Raridon,,Receiving Yards,player_receiving_yards,21.5,2026-12-11T01:15:00Z
+Hunter Henry,,player_longest_reception,player_longest_reception,13.5,2026-12-11T01:15:00Z
+Hunter Henry,,Receiving Yards,player_receiving_yards,28.5,2026-12-11T01:15:00Z
+Jordan Addison,,player_longest_reception,player_longest_reception,19.5,2026-12-11T01:15:00Z
+Jordan Addison,,Receiving Yards,player_receiving_yards,36.5,2026-12-11T01:15:00Z
+Jordan Mason,,Rushing Attempts,player_rush_attempts,12.5,2026-12-11T01:15:00Z
+Jordan Mason,,player_rush_yards,player_rush_yards,47.5,2026-12-11T01:15:00Z
+Justin Jefferson,,player_longest_reception,player_longest_reception,24.5,2026-12-11T01:15:00Z
+Justin Jefferson,,Receiving Yards,player_receiving_yards,78.5,2026-12-11T01:15:00Z
+Kirk Cousins,,player_int,player_int,0.5,2026-12-11T01:15:00Z
+Kirk Cousins,,Passing Attempts,player_pass_attempts,33.5,2026-12-11T01:15:00Z
+Kirk Cousins,,Passing Completions,player_pass_completions,21.5,2026-12-11T01:15:00Z
+Kirk Cousins,,Passing Yards,player_pass_yds,235.5,2026-12-11T01:15:00Z
+Mack Hollins,,player_longest_reception,player_longest_reception,13.5,2026-12-11T01:15:00Z
+Mack Hollins,,Receiving Yards,player_receiving_yards,23.5,2026-12-11T01:15:00Z
+Rhamondre Stevenson,,player_longest_reception,player_longest_reception,9.5,2026-12-11T01:15:00Z
+Rhamondre Stevenson,,Receiving Yards,player_receiving_yards,18.5,2026-12-11T01:15:00Z
+Rhamondre Stevenson,,Rushing Attempts,player_rush_attempts,14.5,2026-12-11T01:15:00Z
+Rhamondre Stevenson,,player_rush_plus_rec_yds,player_rush_plus_rec_yds,81.5,2026-12-11T01:15:00Z
+Rhamondre Stevenson,,player_rush_yards,player_rush_yards,59.5,2026-12-11T01:15:00Z
+Romeo Doubs,,player_longest_reception,player_longest_reception,13.5,2026-12-11T01:15:00Z
+Romeo Doubs,,Receiving Yards,player_receiving_yards,22.5,2026-12-11T01:15:00Z
+T.J. Hockenson,,player_longest_reception,player_longest_reception,19.5,2026-12-11T01:15:00Z
+T.J. Hockenson,,Receiving Yards,player_receiving_yards,47.5,2026-12-11T01:15:00Z
+T.J. Hockenson,,Receptions,player_receptions,4.5,2026-12-11T01:15:00Z
+Tommy DeVito,,Passing Attempts,player_pass_attempts,29.5,2026-12-11T01:15:00Z
+Tommy DeVito,,player_pass_plus_rush_yds,player_pass_plus_rush_yds,201.5,2026-12-11T01:15:00Z
+Tommy DeVito,,Passing Yards,player_pass_yds,180.5,2026-12-11T01:15:00Z
+Tommy DeVito,,player_rush_yards,player_rush_yards,17.5,2026-12-11T01:15:00Z
