@@ -1,104 +1,102 @@
 Player,Team,Status,Detail,Source,CheckedAt
-Mouhamed Gueye,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-CJ McCollum,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jalen Johnson,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Asa Newell,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Henri Veesaar,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Derrick White,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Moritz Wagner,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Nolan Traore,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Kon Knueppel,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Caleb Wilson,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Nae'Qwan Tomlin,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Tobi Lawal,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jett Howard,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Sergio de Larrea,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-P.J. Washington,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Dereck Lively II,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Tarik Biberovic,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Spencer Jones,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Isaiah Joe,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Paul Reed,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Javonte Green,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jalen Duren,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Cade Cunningham,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Taurean Prince,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Stephen Curry,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Draymond Green,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Moses Moody,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jimmy Butler III,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Kristaps Porzingis,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Alperen Sengun,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Tyrese Haliburton,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Johnny Furphy,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Quenton Jackson,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Ben Sheppard,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Yanic Konan Niederhauser,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Bradley Beal,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jordan Miller,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Bronny James,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Luka Doncic,,REVIEW,Bruise,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Quinten Post,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Karim Lopez,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Lawson Lovering,,REVIEW,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Ty Jerome,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Cameron Boozer,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-GG Jackson,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Richie Saunders,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Nate Ament,,OUT,Spasms,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Kyle Kuzma,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Kasparas Jakucionis,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jaime Jaquez Jr.,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Myles Turner,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Terrence Shannon Jr.,,OUT,Bruise,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Bones Hyland,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Joan Beringer,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jaylen Clark,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Donte DiVincenzo,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Anthony Edwards,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-AJ Johnson,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Karlo Matkovic,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Bennedict Mathurin,,OUT,Plantar Fasciitis,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Mohamed Diawara,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jordan Clarkson,,OUT,Plantar Fasciitis,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Miles McBride,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Isaiah Hartenstein,,REVIEW,Spasms,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jalen Williams,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Thomas Sorber,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Cason Wallace,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Chet Holmgren,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Noah Penda,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jonathan Isaac,,OUT,Not Specified,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Paolo Banchero,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Franz Wagner,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Izaiyah Nelson,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jaylen Brown,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Labaron Philon Jr.,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Dean Wade,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Ariel Hukporti,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Luke Kennard,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Koa Peat,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Collin Gillespie,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Mark Williams,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Yang Hansen,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jrue Holiday,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Damian Lillard,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Vit Krejci,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Shaedon Sharpe,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Ben Simmons,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Luke Kornet,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Tobias Harris,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Dylan Harper,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Victor Wembanyama,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jayden Quaintance,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-De'Aaron Fox,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Keldon Johnson,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Collin Murray-Boyles,,OUT,Bruise,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jamison Battle,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Kawhi Leonard,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Trayce Jackson-Davis,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Darryn Peterson,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Josh Green,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Tristan Vukcevic,,OUT,Pinched Nerve,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Justin Champagnie,,OUT,Not Specified,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
-Jamir Watkins,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-16T22:55:56+00:00
+Mouhamed Gueye,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+CJ McCollum,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jalen Johnson,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Asa Newell,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Henri Veesaar,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Payton Pritchard,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Paul George,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Derrick White,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Moritz Wagner,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Nolan Traore,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Kon Knueppel,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Caleb Wilson,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Nae'Qwan Tomlin,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+P.J. Washington,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Tobi Lawal,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jett Howard,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Sergio de Larrea,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Dereck Lively II,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Tarik Biberovic,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Spencer Jones,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Isaiah Joe,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Paul Reed,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Javonte Green,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Cade Cunningham,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Taurean Prince,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+De'Anthony Melton,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Stephen Curry,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Moses Moody,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jimmy Butler III,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Kristaps Porzingis,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Tyrese Haliburton,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Johnny Furphy,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Quenton Jackson,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Ben Sheppard,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Yanic Konan Niederhauser,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Bradley Beal,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jordan Miller,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Cameron Carr,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Bronny James,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Quinten Post,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Karim Lopez,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Lawson Lovering,,REVIEW,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Ty Jerome,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Cameron Boozer,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+GG Jackson,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Richie Saunders,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Kyle Kuzma,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Nate Ament,,OUT,Spasms,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Kasparas Jakucionis,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jaime Jaquez Jr.,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Myles Turner,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Bones Hyland,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Terrence Shannon Jr.,,OUT,Bruise,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Joan Beringer,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Donte DiVincenzo,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Anthony Edwards,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+AJ Johnson,,REVIEW,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Karlo Matkovic,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Bennedict Mathurin,,OUT,Plantar Fasciitis,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jordan Clarkson,,OUT,Plantar Fasciitis,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Mohamed Diawara,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Miles McBride,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Alex Caruso,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Isaiah Hartenstein,,OUT,Spasms,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jalen Williams,,OUT,Fracture,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Thomas Sorber,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Cason Wallace,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Chet Holmgren,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Noah Penda,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jonathan Isaac,,OUT,Not Specified,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Paolo Banchero,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Franz Wagner,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Izaiyah Nelson,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jaylen Brown,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Labaron Philon Jr.,,REVIEW,Day-To-Day,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Dean Wade,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Ariel Hukporti,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Luke Kennard,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Koa Peat,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Collin Gillespie,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Mark Williams,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Yang Hansen,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jrue Holiday,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Damian Lillard,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Vit Krejci,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Shaedon Sharpe,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Ben Simmons,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Luke Kornet,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Tobias Harris,,OUT,Out,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jayden Quaintance,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+De'Aaron Fox,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Keldon Johnson,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jamison Battle,,OUT,Soreness,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Collin Murray-Boyles,,OUT,Bruise,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Kawhi Leonard,,OUT,Inflammation,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Trayce Jackson-Davis,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Darryn Peterson,,OUT,Strain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Josh Green,,OUT,Sprain,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Tristan Vukcevic,,OUT,Pinched Nerve,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Justin Champagnie,,OUT,Not Specified,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
+Jamir Watkins,,OUT,Surgery,https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries,2026-12-17T03:03:57+00:00
