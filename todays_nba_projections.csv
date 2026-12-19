@@ -1,8 +1,8 @@
 Player,Team,Games,Method,Points,Rebounds,Assists,Threes,Steals,Blocks,Turnovers,Field Goals Attempted,Field Goals Made,Free Throws Attempted,Free Throws Made,Points + Rebounds,Points + Assists,Rebounds + Assists,Points + Rebounds + Assists,Steals + Blocks
-Luka Doncic,LAL,8,ESPN recent games only,34.9,6.4,8.1,4.5,1.6,0.4,4.6,26.2,11.5,8.8,7.4,41.2,43.0,14.5,49.4,2.0
+Luka Doncic,LAL,8,ESPN recent games only,34.9,6.5,8.1,4.5,1.6,0.4,4.6,26.2,11.5,8.8,7.4,41.4,43.0,14.6,49.5,2.0
 Cooper Flagg,DAL,10,ESPN recent games only,28.3,7.3,9.4,1.4,2.5,1.3,4.1,19.7,9.2,9.3,8.5,35.6,37.7,16.7,45.0,3.8
 Jamal Murray,DEN,10,ESPN recent games only,27.4,3.5,4.7,3.1,1.7,1.1,2.0,18.6,9.2,6.2,5.9,30.9,32.1,8.2,35.6,2.8
-Austin Reaves,LAL,9,ESPN recent games only,27.3,5.3,5.6,3.0,0.9,0.1,2.7,19.7,9.1,6.9,6.1,32.7,32.9,10.9,38.2,1.0
+Austin Reaves,LAL,9,ESPN recent games only,27.3,5.2,5.6,3.0,0.9,0.1,2.7,19.7,9.1,6.9,6.1,32.6,32.9,10.8,38.1,1.0
 Franz Wagner,ORL,8,ESPN recent games only,24.0,6.8,6.4,0.6,0.9,0.5,3.2,18.8,9.0,6.0,5.4,30.8,30.4,13.1,37.1,1.4
 Deni Avdija,POR,10,ESPN recent games only,23.5,8.8,6.4,2.0,1.2,0.6,4.1,16.6,7.4,9.5,6.7,32.3,29.9,15.2,38.7,1.8
 Nikola Jokic,DEN,10,ESPN recent games only,23.1,9.7,8.2,1.4,1.5,0.5,4.5,16.6,8.7,5.3,4.3,32.8,31.3,17.9,41.0,2.0
