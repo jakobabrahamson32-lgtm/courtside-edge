@@ -1,66 +1,43 @@
 Player,Team,Stat,SportsbookLine,GameStartsAt
-Cyrus Allen,,Receiving Yards,19.5,2026-12-22T01:16:00Z
-DeMario Douglas,,Receiving Yards,22.5,2026-12-22T01:16:00Z
-Efton Chism III,,Receiving Yards,0.5,2026-12-22T01:16:00Z
-Eli Raridon,,Receiving Yards,18.5,2026-12-22T01:16:00Z
-Emmett Johnson,,Receiving Yards,14.5,2026-12-22T01:16:00Z
-Hunter Henry,,Receiving Yards,28.5,2026-12-22T01:16:00Z
-Josh Downs,,Receiving Yards,42.5,2026-12-22T01:16:00Z
-Josh Downs,,Receptions,4.0,2026-12-22T01:16:00Z
-Kenneth Walker III,,Receiving Yards,16.5,2026-12-22T01:16:00Z
-Kenneth Walker III,,Receptions,2.5,2026-12-22T01:16:00Z
-Kenneth Walker III,,Rushing Attempts,19.5,2026-12-22T01:16:00Z
-Mack Hollins,,Receiving Yards,28.5,2026-12-22T01:16:00Z
-Noah Gray,,Receiving Yards,10.5,2026-12-22T01:16:00Z
-Patrick Mahomes,,Passing Attempts,32.5,2026-12-22T01:16:00Z
-Patrick Mahomes,,Passing Completions,20.5,2026-12-22T01:16:00Z
-Patrick Mahomes,,Passing TDs,1.5,2026-12-22T01:16:00Z
-Patrick Mahomes,,Passing Yards,229.5,2026-12-22T01:16:00Z
-Rashee Rice,,Receiving Yards,35.5,2026-12-22T01:16:00Z
-Rhamondre Stevenson,,Receiving Yards,18.5,2026-12-22T01:16:00Z
-Rhamondre Stevenson,,Receptions,3.5,2026-12-22T01:16:00Z
-Rhamondre Stevenson,,Rushing Attempts,14.0,2026-12-22T01:16:00Z
-Romeo Doubs,,Receiving Yards,26.5,2026-12-22T01:16:00Z
-Romeo Doubs,,Receiving Yards,28.5,2026-12-22T01:16:00Z
-Romeo Doubs,,Receptions,2.5,2026-12-22T01:16:00Z
-Tommy DeVito,,Passing Attempts,29.0,2026-12-22T01:16:00Z
-Tommy DeVito,,Passing Completions,16.5,2026-12-22T01:16:00Z
-Tommy DeVito,,Passing TDs,0.5,2026-12-22T01:16:00Z
-Tommy DeVito,,Passing Yards,160.5,2026-12-22T01:16:00Z
-Travis Kelce,,Receiving Yards,41.5,2026-12-22T01:16:00Z
-Xavier Worthy,,Receiving Yards,14.5,2026-12-22T01:16:00Z
-C.J. Stroud,,Passing Attempts,36.5,2026-12-25T01:15:00Z
+C.J. Stroud,,Passing Attempts,33.0,2026-12-25T01:15:00Z
 C.J. Stroud,,Passing Completions,21.5,2026-12-25T01:15:00Z
 C.J. Stroud,,Passing Yards,226.5,2026-12-25T01:15:00Z
 Dalton Schultz,,Receiving Yards,23.5,2026-12-25T01:15:00Z
-DeVonta Smith,,Receiving Yards,54.5,2026-12-25T01:15:00Z
+Dalton Schultz,,Receptions,2.5,2026-12-25T01:15:00Z
+DeVonta Smith,,Receiving Yards,55.5,2026-12-25T01:15:00Z
 Jawhar Jordan,,Receiving Yards,4.5,2026-12-25T01:15:00Z
 Jawhar Jordan,,Rushing Attempts,8.5,2026-12-25T01:15:00Z
 Marvin Harrison Jr.,,Receiving Yards,28.5,2026-12-25T01:15:00Z
-Nico Collins,,Receiving Yards,54.5,2026-12-25T01:15:00Z
-Tank Dell,,Receiving Yards,28.5,2026-12-25T01:15:00Z
+Nico Collins,,Receiving Yards,56.5,2026-12-25T01:15:00Z
+Tank Dell,,Receiving Yards,30.5,2026-12-25T01:15:00Z
 Tank Dell,,Receptions,2.5,2026-12-25T01:15:00Z
-Tanner McKee,,Passing Attempts,35.5,2026-12-25T01:15:00Z
-Tanner McKee,,Passing Completions,19.5,2026-12-25T01:15:00Z
-Tanner McKee,,Passing Yards,192.5,2026-12-25T01:15:00Z
-Woody Marks,,Receiving Yards,14.5,2026-12-25T01:15:00Z
-Xavier Hutchinson,,Receiving Yards,29.5,2026-12-25T01:15:00Z
+Tanner McKee,,Passing Attempts,31.5,2026-12-25T01:15:00Z
+Tanner McKee,,Passing Completions,18.5,2026-12-25T01:15:00Z
+Tanner McKee,,Passing Yards,182.5,2026-12-25T01:15:00Z
+Tanner McKee,,Passing Yards,183.5,2026-12-25T01:15:00Z
+Woody Marks,,Receiving Yards,15.5,2026-12-25T01:15:00Z
+Woody Marks,,Receiving Yards,16.5,2026-12-25T01:15:00Z
+Woody Marks,,Receptions,2.5,2026-12-25T01:15:00Z
+Woody Marks,,Rushing Attempts,11.5,2026-12-25T01:15:00Z
+Xavier Hutchinson,,Receiving Yards,30.5,2026-12-25T01:15:00Z
 Caleb Williams,,Passing Attempts,34.5,2026-12-25T13:00:00.000-05:00
+Caleb Williams,,Passing Completions,22.0,2026-12-25T13:00:00.000-05:00
 Caleb Williams,,Passing Yards,239.5,2026-12-25T13:00:00.000-05:00
-Chris Brooks,,Receiving Yards,14.5,2026-12-25T13:00:00.000-05:00
-Christian Watson,,Receiving Yards,75.5,2026-12-25T13:00:00.000-05:00
+Chris Brooks,,Receiving Yards,15.5,2026-12-25T13:00:00.000-05:00
+Christian Watson,,Receiving Yards,76.5,2026-12-25T13:00:00.000-05:00
 Christian Watson,,Receptions,4.5,2026-12-25T13:00:00.000-05:00
 D'Andre Swift,,Receiving Yards,15.5,2026-12-25T13:00:00.000-05:00
 D'Andre Swift,,Rushing Attempts,11.5,2026-12-25T13:00:00.000-05:00
-Jonnu Smith,,Receiving Yards,15.5,2026-12-25T13:00:00.000-05:00
-Jordan Love,,Passing Attempts,36.5,2026-12-25T13:00:00.000-05:00
-Jordan Love,,Passing Yards,262.5,2026-12-25T13:00:00.000-05:00
-Josh Jacobs,,Receiving Yards,19.5,2026-12-25T13:00:00.000-05:00
+Jonnu Smith,,Receiving Yards,17.5,2026-12-25T13:00:00.000-05:00
+Jordan Love,,Passing Attempts,35.5,2026-12-25T13:00:00.000-05:00
+Jordan Love,,Passing Completions,22.5,2026-12-25T13:00:00.000-05:00
+Jordan Love,,Passing Yards,266.5,2026-12-25T13:00:00.000-05:00
+Josh Jacobs,,Receiving Yards,20.5,2026-12-25T13:00:00.000-05:00
 Josh Jacobs,,Rushing Attempts,15.5,2026-12-25T13:00:00.000-05:00
 Kalif Raymond,,Receiving Yards,25.5,2026-12-25T13:00:00.000-05:00
 Kyle Monangai,,Receiving Yards,6.5,2026-12-25T13:00:00.000-05:00
 Kyle Monangai,,Rushing Attempts,10.5,2026-12-25T13:00:00.000-05:00
-Luther Burden III,,Receiving Yards,56.5,2026-12-25T13:00:00.000-05:00
+Luther Burden III,,Receiving Yards,57.5,2026-12-25T13:00:00.000-05:00
 Matthew Golden,,Receiving Yards,76.5,2026-12-25T13:00:00.000-05:00
 Rome Odunze,,Receiving Yards,62.5,2026-12-25T13:00:00.000-05:00
 Savion Williams,,Receiving Yards,22.5,2026-12-25T13:00:00.000-05:00
@@ -71,7 +48,6 @@ Bo Nix,,Passing Completions,22.5,2026-12-25T16:30:00.000-05:00
 Bo Nix,,Passing Yards,227.5,2026-12-25T16:30:00.000-05:00
 Courtland Sutton,,Receiving Yards,22.5,2026-12-25T16:30:00.000-05:00
 DJ Moore,,Receiving Yards,56.5,2026-12-25T16:30:00.000-05:00
-DJ Moore,,Receptions,4.5,2026-12-25T16:30:00.000-05:00
 Dalton Kincaid,,Receiving Yards,37.5,2026-12-25T16:30:00.000-05:00
 Dawson Knox,,Receiving Yards,9.5,2026-12-25T16:30:00.000-05:00
 Evan Engram,,Receiving Yards,13.5,2026-12-25T16:30:00.000-05:00
@@ -86,12 +62,12 @@ Josh Allen,,Passing Completions,20.5,2026-12-25T16:30:00.000-05:00
 Josh Allen,,Passing TDs,1.5,2026-12-25T16:30:00.000-05:00
 Josh Allen,,Passing Yards,237.5,2026-12-25T16:30:00.000-05:00
 Josh Allen,,Rushing Attempts,7.5,2026-12-25T16:30:00.000-05:00
-Keon Coleman,,Receiving Yards,16.5,2026-12-25T16:30:00.000-05:00
+Keon Coleman,,Receiving Yards,19.5,2026-12-25T16:30:00.000-05:00
 Keon Coleman,,Receptions,1.5,2026-12-25T16:30:00.000-05:00
 Khalil Shakir,,Receiving Yards,46.5,2026-12-25T16:30:00.000-05:00
 Pat Bryant,,Receiving Yards,55.5,2026-12-25T16:30:00.000-05:00
 Pat Bryant,,Receptions,4.5,2026-12-25T16:30:00.000-05:00
-RJ Harvey,,Receiving Yards,29.5,2026-12-25T16:30:00.000-05:00
+RJ Harvey,,Receiving Yards,28.5,2026-12-25T16:30:00.000-05:00
 RJ Harvey,,Receptions,3.5,2026-12-25T16:30:00.000-05:00
 Troy Franklin,,Receiving Yards,5.5,2026-12-25T16:30:00.000-05:00
 Ty Johnson,,Receiving Yards,15.5,2026-12-25T16:30:00.000-05:00
@@ -103,7 +79,7 @@ Blake Corum,,Rushing Attempts,18.5,2026-12-26T01:15:00Z
 Colby Parkinson,,Receiving Yards,33.5,2026-12-26T01:15:00Z
 Cooper Kupp,,Receiving Yards,22.5,2026-12-26T01:15:00Z
 Cooper Kupp,,Receptions,2.5,2026-12-26T01:15:00Z
-Jaxon Smith-Njigba,,Receiving Yards,91.5,2026-12-26T01:15:00Z
+Jaxon Smith-Njigba,,Receiving Yards,92.5,2026-12-26T01:15:00Z
 Jaxon Smith-Njigba,,Receptions,6.5,2026-12-26T01:15:00Z
 Kyren Williams,,Receiving Yards,15.5,2026-12-26T01:15:00Z
 Kyren Williams,,Receptions,2.5,2026-12-26T01:15:00Z
@@ -114,33 +90,35 @@ Matthew Stafford,,Passing Yards,205.5,2026-12-26T01:15:00Z
 Rashid Shaheed,,Receiving Yards,18.5,2026-12-26T01:15:00Z
 Sam Darnold,,Passing Attempts,31.5,2026-12-26T01:15:00Z
 Sam Darnold,,Passing Completions,18.5,2026-12-26T01:15:00Z
-Sam Darnold,,Passing Yards,221.5,2026-12-26T01:15:00Z
+Sam Darnold,,Passing Yards,220.5,2026-12-26T01:15:00Z
 Tory Horton,,Receiving Yards,4.5,2026-12-26T01:15:00Z
 Tyler Higbee,,Receiving Yards,26.5,2026-12-26T01:15:00Z
 Andrei Iosivas,,Receiving Yards,10.5,2026-12-26T16:30:00.000-05:00
-Anthony Gould,,Receiving Yards,29.5,2026-12-26T16:30:00.000-05:00
+Anthony Gould,,Receiving Yards,32.5,2026-12-26T16:30:00.000-05:00
 Anthony Gould,,Receptions,2.5,2026-12-26T16:30:00.000-05:00
+Anthony Richardson Sr.,,Passing Attempts,29.5,2026-12-26T16:30:00.000-05:00
+Anthony Richardson Sr.,,Passing Completions,17.5,2026-12-26T16:30:00.000-05:00
 Anthony Richardson Sr.,,Passing Yards,202.5,2026-12-26T16:30:00.000-05:00
 Ashton Dulin,,Receiving Yards,15.5,2026-12-26T16:30:00.000-05:00
 Colbie Young,,Receiving Yards,9.5,2026-12-26T16:30:00.000-05:00
-Colbie Young,,Receiving Yards,10.5,2026-12-26T16:30:00.000-05:00
 Dohnte Meyers,,Receiving Yards,4.5,2026-12-26T16:30:00.000-05:00
-Drew Sample,,Receiving Yards,6.5,2026-12-26T16:30:00.000-05:00
+Drew Sample,,Receiving Yards,7.5,2026-12-26T16:30:00.000-05:00
 Ja'Marr Chase,,Receiving Yards,92.5,2026-12-26T16:30:00.000-05:00
 Ja'Marr Chase,,Receptions,7.0,2026-12-26T16:30:00.000-05:00
 Jack Endries,,Receiving Yards,9.5,2026-12-26T16:30:00.000-05:00
 Jack Endries,,Receptions,1.5,2026-12-26T16:30:00.000-05:00
+Joe Burrow,,Passing Attempts,37.5,2026-12-26T16:30:00.000-05:00
+Joe Burrow,,Passing Completions,26.5,2026-12-26T16:30:00.000-05:00
 Joe Burrow,,Passing Yards,288.5,2026-12-26T16:30:00.000-05:00
-Jonathan Taylor,,Receiving Yards,25.5,2026-12-26T16:30:00.000-05:00
+Jonathan Taylor,,Receiving Yards,24.5,2026-12-26T16:30:00.000-05:00
 Jonathan Taylor,,Receptions,3.5,2026-12-26T16:30:00.000-05:00
+Jonathan Taylor,,Rushing Attempts,15.5,2026-12-26T16:30:00.000-05:00
 Laquon Treadwell,,Receiving Yards,32.5,2026-12-26T16:30:00.000-05:00
 Laquon Treadwell,,Receptions,2.5,2026-12-26T16:30:00.000-05:00
 Mike Gesicki,,Receiving Yards,22.5,2026-12-26T16:30:00.000-05:00
-Seth McGowan,,Receptions,0.5,2026-12-26T16:30:00.000-05:00
 Tee Higgins,,Receiving Yards,72.5,2026-12-26T16:30:00.000-05:00
 Tee Higgins,,Receptions,4.5,2026-12-26T16:30:00.000-05:00
 Tyler Warren,,Receiving Yards,41.5,2026-12-26T16:30:00.000-05:00
-Tyler Warren,,Receptions,4.5,2026-12-26T16:30:00.000-05:00
 Aaron Jones Sr.,,Receiving Yards,14.5,2026-12-27T01:00:00Z
 Aaron Jones Sr.,,Receptions,2.5,2026-12-27T01:00:00Z
 Antonio Williams,,Receiving Yards,37.5,2026-12-27T01:00:00Z
@@ -150,7 +128,7 @@ Chig Okonkwo,,Receiving Yards,26.5,2026-12-27T01:00:00Z
 Jacory Croskey-Merritt,,Receiving Yards,5.5,2026-12-27T01:00:00Z
 Jayden Daniels,,Passing Yards,203.5,2026-12-27T01:00:00Z
 Jordan Addison,,Receiving Yards,42.5,2026-12-27T01:00:00Z
-Jordan Mason,,Receiving Yards,2.5,2026-12-27T01:00:00Z
+Jordan Mason,,Receiving Yards,1.5,2026-12-27T01:00:00Z
 Justin Jefferson,,Receiving Yards,77.5,2026-12-27T01:00:00Z
 Justin Jefferson,,Receptions,6.5,2026-12-27T01:00:00Z
 Kirk Cousins,,Passing Yards,244.5,2026-12-27T01:00:00Z
@@ -159,55 +137,69 @@ Rachaad White,,Receiving Yards,5.5,2026-12-27T01:00:00Z
 Stefon Diggs,,Receiving Yards,41.5,2026-12-27T01:00:00Z
 T.J. Hockenson,,Receiving Yards,44.5,2026-12-27T01:00:00Z
 T.J. Hockenson,,Receptions,4.5,2026-12-27T01:00:00Z
-Baker Mayfield,,Passing Yards,229.5,2026-12-27T13:00:00.000-05:00
+Alvin Kamara,,Receiving Yards,5.5,2026-12-27T13:00:00.000-05:00
+Audric Estime,,Receiving Yards,7.5,2026-12-27T13:00:00.000-05:00
+Baker Mayfield,,Passing Yards,224.5,2026-12-27T13:00:00.000-05:00
 Bryce Young,,Passing TDs,1.5,2026-12-27T13:00:00.000-05:00
 Bryce Young,,Passing Yards,226.5,2026-12-27T13:00:00.000-05:00
 Cade Otton,,Receiving Yards,31.5,2026-12-27T13:00:00.000-05:00
-Caleb Douglas,,Receiving Yards,45.5,2026-12-27T13:00:00.000-05:00
-Caleb Douglas,,Receiving Yards,46.5,2026-12-27T13:00:00.000-05:00
-Chris Bell,,Receiving Yards,30.5,2026-12-27T13:00:00.000-05:00
+Cade Otton,,Receptions,3.5,2026-12-27T13:00:00.000-05:00
+Caleb Douglas,,Receiving Yards,43.5,2026-12-27T13:00:00.000-05:00
+Carson Beck,,Passing Yards,211.5,2026-12-27T13:00:00.000-05:00
+Chris Bell,,Receiving Yards,31.5,2026-12-27T13:00:00.000-05:00
 Chris Olave,,Receiving Yards,71.5,2026-12-27T13:00:00.000-05:00
 Chuba Hubbard,,Receiving Yards,19.5,2026-12-27T13:00:00.000-05:00
-Chuba Hubbard,,Receiving Yards,20.5,2026-12-27T13:00:00.000-05:00
-DK Metcalf,,Receiving Yards,41.5,2026-12-27T13:00:00.000-05:00
+DK Metcalf,,Receiving Yards,43.5,2026-12-27T13:00:00.000-05:00
 DK Metcalf,,Receptions,3.5,2026-12-27T13:00:00.000-05:00
-Darnell Washington,,Receiving Yards,12.5,2026-12-27T13:00:00.000-05:00
-Denzel Boston,,Receiving Yards,34.5,2026-12-27T13:00:00.000-05:00
+Darnell Washington,,Receiving Yards,11.5,2026-12-27T13:00:00.000-05:00
+Denzel Boston,,Receiving Yards,35.5,2026-12-27T13:00:00.000-05:00
 Derrick Henry,,Receiving Yards,8.5,2026-12-27T13:00:00.000-05:00
 Derrick Henry,,Receptions,1.5,2026-12-27T13:00:00.000-05:00
-Emeka Egbuka,,Receiving Yards,45.5,2026-12-27T13:00:00.000-05:00
+Devaughn Vele,,Receiving Yards,26.5,2026-12-27T13:00:00.000-05:00
+Elijah Higgins,,Receiving Yards,6.5,2026-12-27T13:00:00.000-05:00
+Emeka Egbuka,,Receiving Yards,42.5,2026-12-27T13:00:00.000-05:00
 Garrett Wilson,,Receiving Yards,58.5,2026-12-27T13:00:00.000-05:00
 Geno Smith,,Passing Yards,212.5,2026-12-27T13:00:00.000-05:00
 Germie Bernard,,Receiving Yards,33.5,2026-12-27T13:00:00.000-05:00
 Greg Dulcich,,Receiving Yards,27.5,2026-12-27T13:00:00.000-05:00
 Harold Fannin Jr.,,Receiving Yards,47.5,2026-12-27T13:00:00.000-05:00
 Harrison Wallace III,,Receiving Yards,47.5,2026-12-27T13:00:00.000-05:00
-Jacoby Brissett,,Passing Yards,230.5,2026-12-27T13:00:00.000-05:00
+Jacoby Brissett,,Passing Yards,229.5,2026-12-27T13:00:00.000-05:00
 Jalen Coker,,Receiving Yards,48.5,2026-12-27T13:00:00.000-05:00
+Jalen McMillan,,Receiving Yards,26.5,2026-12-27T13:00:00.000-05:00
 Jaylen Warren,,Receiving Yards,14.5,2026-12-27T13:00:00.000-05:00
 Jaylen Warren,,Receptions,2.5,2026-12-27T13:00:00.000-05:00
-Jordyn Tyson,,Receiving Yards,36.5,2026-12-27T13:00:00.000-05:00
+Jordyn Tyson,,Receiving Yards,37.5,2026-12-27T13:00:00.000-05:00
 Justice Hill,,Receiving Yards,21.5,2026-12-27T13:00:00.000-05:00
 Justin Herbert,,Passing Yards,231.5,2026-12-27T13:00:00.000-05:00
-KC Concepcion Jr.,,Receiving Yards,46.5,2026-12-27T13:00:00.000-05:00
-Kevin Coleman Jr.,,Receiving Yards,12.5,2026-12-27T13:00:00.000-05:00
+Juwan Johnson,,Receiving Yards,29.5,2026-12-27T13:00:00.000-05:00
+KC Concepcion Jr.,,Receiving Yards,47.5,2026-12-27T13:00:00.000-05:00
+Kevin Coleman Jr.,,Receiving Yards,13.5,2026-12-27T13:00:00.000-05:00
+Kyle Pitts Sr.,,Receiving Yards,46.5,2026-12-27T13:00:00.000-05:00
+Kyle Pitts Sr.,,Receptions,4.5,2026-12-27T13:00:00.000-05:00
 Ladd McConkey,,Receiving Yards,61.5,2026-12-27T13:00:00.000-05:00
 Malik Willis,,Passing Yards,180.5,2026-12-27T13:00:00.000-05:00
 Mark Andrews,,Receiving Yards,26.5,2026-12-27T13:00:00.000-05:00
-Matt Hibner,,Receiving Yards,11.5,2026-12-27T13:00:00.000-05:00
-Matt Hibner,,Receptions,1.5,2026-12-27T13:00:00.000-05:00
+Matt Hibner,,Receiving Yards,10.5,2026-12-27T13:00:00.000-05:00
 Michael Pittman Jr.,,Receiving Yards,6.5,2026-12-27T13:00:00.000-05:00
+Noah Fant,,Receiving Yards,11.5,2026-12-27T13:00:00.000-05:00
 Ollie Gordon II,,Receiving Yards,12.5,2026-12-27T13:00:00.000-05:00
-Pat Freiermuth,,Receiving Yards,32.5,2026-12-27T13:00:00.000-05:00
-Pat Freiermuth,,Receiving Yards,33.5,2026-12-27T13:00:00.000-05:00
-Rashod Bateman,,Receiving Yards,20.5,2026-12-27T13:00:00.000-05:00
+Pat Freiermuth,,Receiving Yards,30.5,2026-12-27T13:00:00.000-05:00
+Reggie Virgil,,Receiving Yards,30.5,2026-12-27T13:00:00.000-05:00
 Rico Dowdle,,Receiving Yards,7.5,2026-12-27T13:00:00.000-05:00
 Rico Dowdle,,Receptions,1.5,2026-12-27T13:00:00.000-05:00
 Roman Wilson,,Receiving Yards,7.5,2026-12-27T13:00:00.000-05:00
-Shedeur Sanders,,Passing Yards,201.5,2026-12-27T13:00:00.000-05:00
-Tetairoa McMillan,,Receiving Yards,65.5,2026-12-27T13:00:00.000-05:00
+Shedeur Sanders,,Passing Yards,202.5,2026-12-27T13:00:00.000-05:00
+Simi Fehoko,,Receiving Yards,20.5,2026-12-27T13:00:00.000-05:00
+Spencer Rattler,,Passing TDs,1.5,2026-12-27T13:00:00.000-05:00
+Spencer Rattler,,Passing Yards,243.5,2026-12-27T13:00:00.000-05:00
+Ted Hurst III,,Receiving Yards,36.5,2026-12-27T13:00:00.000-05:00
+Ted Hurst III,,Receptions,2.5,2026-12-27T13:00:00.000-05:00
+Tetairoa McMillan,,Receiving Yards,64.5,2026-12-27T13:00:00.000-05:00
+Travis Etienne Jr.,,Receiving Yards,12.5,2026-12-27T13:00:00.000-05:00
 Trey McBride,,Receiving Yards,62.5,2026-12-27T13:00:00.000-05:00
-Will Howard,,Passing Yards,187.5,2026-12-27T13:00:00.000-05:00
+Trey McBride,,Receptions,6.5,2026-12-27T13:00:00.000-05:00
+Will Howard,,Passing Yards,188.5,2026-12-27T13:00:00.000-05:00
 Zay Flowers,,Receiving Yards,69.5,2026-12-27T13:00:00.000-05:00
 Zay Flowers,,Receptions,5.5,2026-12-27T13:00:00.000-05:00
 Ashton Jeanty,,Receiving Yards,32.5,2026-12-27T16:05:00.000-05:00
@@ -216,13 +208,21 @@ Cam Ward,,Passing Yards,236.5,2026-12-27T16:05:00.000-05:00
 Fernando Mendoza,,Passing Yards,219.5,2026-12-27T16:05:00.000-05:00
 Brock Purdy,,Passing Yards,260.5,2026-12-27T16:25:00.000-05:00
 Christian McCaffrey,,Receiving Yards,35.5,2026-12-27T16:25:00.000-05:00
+Bhayshul Tuten,,Receiving Yards,13.5,2026-12-28T01:20:00Z
+Brenton Strange,,Receiving Yards,22.5,2026-12-28T01:20:00Z
+Brian Thomas Jr.,,Receiving Yards,14.5,2026-12-28T01:20:00Z
 CeeDee Lamb,,Receiving Yards,88.5,2026-12-28T01:20:00Z
 Dak Prescott,,Passing Yards,258.5,2026-12-28T01:20:00Z
-George Pickens,,Receiving Yards,62.5,2026-12-28T01:20:00Z
+George Pickens,,Receiving Yards,69.5,2026-12-28T01:20:00Z
 Jakobi Meyers,,Receiving Yards,45.5,2026-12-28T01:20:00Z
 Javonte Williams,,Receiving Yards,12.5,2026-12-28T01:20:00Z
-Parker Washington,,Receiving Yards,74.5,2026-12-28T01:20:00Z
-Trevor Lawrence,,Passing Yards,257.5,2026-12-28T01:20:00Z
+Javonte Williams,,Receptions,2.5,2026-12-28T01:20:00Z
+Josh Cameron,,Receiving Yards,20.5,2026-12-28T01:20:00Z
+Nate Boerkircher,,Receiving Yards,8.5,2026-12-28T01:20:00Z
+Parker Washington,,Receiving Yards,72.5,2026-12-28T01:20:00Z
+Ryan Flournoy,,Receiving Yards,26.5,2026-12-28T01:20:00Z
+Ryan Flournoy,,Receptions,2.5,2026-12-28T01:20:00Z
+Trevor Lawrence,,Passing Yards,254.5,2026-12-28T01:20:00Z
 Isaiah Likely,,Receiving Yards,53.5,2026-12-29T01:15:00Z
 J.J. McCarthy,,Passing Yards,228.5,2026-12-29T01:15:00Z
 Jahmyr Gibbs,,Receiving Yards,34.5,2026-12-29T01:15:00Z
