@@ -1,156 +1,238 @@
 playerName,team,stat,line,league,isLive,isCombo,isPromo,oddsType,projectionType,marketKey,gameStartsAt
+AJ Dybantsa,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_fg_made,6.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_free_throws_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_free_throws_made,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T18:10:00Z
 AJ Dybantsa,,Points,17.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 AJ Dybantsa,,player_pts_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 AJ Dybantsa,,player_pts_rebs,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
-AJ Dybantsa,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 AJ Dybantsa,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
-AJ Dybantsa,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
-AJ Dybantsa,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
+Alex Sarr,,player_3_pt_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Alex Sarr,,Assists,1.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
+Alex Sarr,,player_fg_attempted,9.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Alex Sarr,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T18:10:00Z
 Alex Sarr,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Alex Sarr,,player_pts_asts,11.0,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Alex Sarr,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Alex Sarr,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
-Alex Sarr,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Alex Sarr,,player_rebs_asts,7.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
+Anthony Davis,,player_3_pt_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Anthony Davis,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
 Anthony Davis,,player_blocks,1.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T18:10:00Z
+Anthony Davis,,player_fg_attempted,16.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Anthony Davis,,player_free_throws_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
+Anthony Davis,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T18:10:00Z
 Anthony Davis,,Points,23.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Anthony Davis,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Anthony Davis,,player_pts_rebs,34.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Anthony Davis,,player_pts_rebs_asts,37.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Anthony Davis,,player_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
-Anthony Davis,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T18:10:00Z
+Anthony Davis,,player_two_pointers_attempted,15.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+Anthony Davis,,player_two_pointers_made,8.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T18:10:00Z
 Deni Avdija,,Assists,6.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
+Deni Avdija,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T18:10:00Z
 Deni Avdija,,Points,23.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Deni Avdija,,player_pts_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Deni Avdija,,player_pts_rebs,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
+Deni Avdija,,player_pts_rebs,32.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Deni Avdija,,player_pts_rebs_asts,38.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Deni Avdija,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Deni Avdija,,player_rebs_asts,14.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
 Deni Avdija,,player_turnovers,3.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
 Donovan Clingan,,player_blks_plus_stls,2.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T18:10:00Z
 Donovan Clingan,,player_blocks,1.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T18:10:00Z
+Donovan Clingan,,player_fg_attempted,7.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Donovan Clingan,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T18:10:00Z
 Donovan Clingan,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Donovan Clingan,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Donovan Clingan,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Donovan Clingan,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
-Donovan Clingan,,Rebounds,10.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Donovan Clingan,,player_rebs_asts,13.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
-Donovan Clingan,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T18:10:00Z
 Donovan Clingan,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T18:10:00Z
-Ja Morant,,Assists,5.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
-Ja Morant,,Points,20.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
+Donovan Clingan,,player_two_pointers_made,3.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T18:10:00Z
+Ja Morant,,player_3_pt_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Ja Morant,,player_fg_attempted,14.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Ja Morant,,player_free_throws_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
+Ja Morant,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Ja Morant,,player_pts_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
-Ja Morant,,player_pts_rebs,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
+Ja Morant,,player_pts_rebs,23.0,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Ja Morant,,player_pts_rebs_asts,29.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
-Ja Morant,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
 Ja Morant,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
 Jayson Kent,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Jayson Kent,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
+Jayson Kent,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T18:10:00Z
+Jayson Kent,,player_two_pointers_made,0.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T18:10:00Z
+Jrue Holiday,,player_fg_attempted,11.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
 Jrue Holiday,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Jrue Holiday,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Jrue Holiday,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Jrue Holiday,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
+Jrue Holiday,,player_two_pointers_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+Kyshawn George,,Assists,3.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
+Kyshawn George,,player_fg_attempted,13.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Kyshawn George,,player_free_throws_attempted,2.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
 Kyshawn George,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Kyshawn George,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Kyshawn George,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Kyshawn George,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Kyshawn George,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
+Kyshawn George,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
+Robert Williams III,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T18:10:00Z
 Robert Williams III,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Robert Williams III,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Robert Williams III,,player_pts_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Robert Williams III,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Robert Williams III,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
+Robert Williams III,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T18:10:00Z
 Robert Williams III,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
+Scoot Henderson,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
+Scoot Henderson,,player_fg_attempted,9.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
 Scoot Henderson,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Scoot Henderson,,player_pts_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Scoot Henderson,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Scoot Henderson,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Scoot Henderson,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
+Scoot Henderson,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T18:10:00Z
 Scoot Henderson,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
+Scoot Henderson,,player_two_pointers_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+Sidy Cissoko,,player_free_throws_attempted,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
+Sidy Cissoko,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T18:10:00Z
 Sidy Cissoko,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Sidy Cissoko,,player_pts_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Sidy Cissoko,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T18:10:00Z
 Sidy Cissoko,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
+Sidy Cissoko,,player_two_pointers_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+Toumani Camara,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T18:10:00Z
+Toumani Camara,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T18:10:00Z
+Toumani Camara,,player_free_throws_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
 Toumani Camara,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
 Toumani Camara,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
-Toumani Camara,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
+Toumani Camara,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Toumani Camara,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
+Toumani Camara,,player_pts_rebs_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Toumani Camara,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Toumani Camara,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
+Toumani Camara,,player_two_pointers_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
 Trae Young,,Assists,7.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T18:10:00Z
-Trae Young,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
-Trae Young,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
+Trae Young,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T18:10:00Z
+Trae Young,,player_fg_attempted,13.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+Trae Young,,player_free_throws_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T18:10:00Z
+Trae Young,,Points,17.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T18:10:00Z
+Trae Young,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T18:10:00Z
 Trae Young,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T18:10:00Z
 Trae Young,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T18:10:00Z
 Trae Young,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T18:10:00Z
 Trae Young,,player_rebs_asts,10.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T18:10:00Z
-Trae Young,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T18:10:00Z
+Trae Young,,player_two_pointers_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_fg_attempted,16.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_two_pointers_attempted,12.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
+AJ Dybantsa,,player_two_pointers_made,5.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T18:10:00Z
 AJ Dybantsa + Deni Avdija,,player_points_combo,41.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
 AJ Dybantsa + Deni Avdija,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T18:10:00Z
-AJ Dybantsa + Ja Morant,,player_points_combo,38.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+AJ Dybantsa + Ja Morant,,player_points_combo,38.0,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
 AJ Dybantsa + Toumani Camara,,player_points_combo,31.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+Anthony Davis,,player_free_throws_made,4.0,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T18:10:00Z
 Anthony Davis + Deni Avdija,,player_points_combo,47.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
 Anthony Davis + Deni Avdija,,player_rebounds_combo,18.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T18:10:00Z
 Anthony Davis + Donovan Clingan,,player_rebounds_combo,22.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T18:10:00Z
 Anthony Davis + Ja Morant,,player_points_combo,43.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+Deni Avdija,,player_fg_made,8.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T18:10:00Z
+Deni Avdija,,player_two_pointers_made,6.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T18:10:00Z
 Deni Avdija + Kyshawn George,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
 Deni Avdija + Trae Young,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
 Deni Avdija + Trae Young,,player_assists_combo,13.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T18:10:00Z
 Deni Avdija + Trae Young,,player_points_combo,40.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+Ja Morant,,player_fg_made,7.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T18:10:00Z
+Ja Morant,,player_free_throws_made,3.0,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T18:10:00Z
+Ja Morant,,player_two_pointers_attempted,10.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T18:10:00Z
 Ja Morant + Kyshawn George,,player_assists_combo,9.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T18:10:00Z
 Ja Morant + Trae Young,,player_assists_combo,13.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T18:10:00Z
 Ja Morant + Trae Young,,player_points_combo,36.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+Jrue Holiday,,player_3_pt_attempted,6.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Jrue Holiday,,player_fg_made,5.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T18:10:00Z
 Jrue Holiday + Kyshawn George,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
 Jrue Holiday + Kyshawn George,,player_assists_combo,8.0,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T18:10:00Z
 Jrue Holiday + Trae Young,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
+Kyshawn George,,player_3_pt_attempted,6.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Kyshawn George,,player_fg_made,6.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T18:10:00Z
 Kyshawn George + Toumani Camara,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
+Scoot Henderson,,player_3_pt_attempted,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Toumani Camara,,player_3_pt_attempted,7.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
+Toumani Camara,,player_fg_attempted,11.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T18:10:00Z
 Toumani Camara + Trae Young,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T18:10:00Z
 Toumani Camara + Trae Young,,player_points_combo,30.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T18:10:00Z
+Trae Young,,player_3_pt_attempted,7.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T18:10:00Z
 Brandon Miller,,Assists,3.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T20:40:00Z
-Brandon Miller,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
-Brandon Miller,,Points,21.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
+Brandon Miller,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T20:40:00Z
+Brandon Miller,,player_fg_attempted,18.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Brandon Miller,,player_free_throws_made,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
+Brandon Miller,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Brandon Miller,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Brandon Miller,,player_pts_rebs,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
-Brandon Miller,,player_pts_rebs_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
+Brandon Miller,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Brandon Miller,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
+Brandon Miller,,player_two_pointers_attempted,10.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_fg_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_fg_made,3.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_free_throws_attempted,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,player_pts_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
-Christian Anderson Jr.,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T20:40:00Z
 Christian Anderson Jr.,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_two_pointers_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
+Christian Anderson Jr.,,player_two_pointers_made,1.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Corey Kispert,,player_3_pt_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Corey Kispert,,player_free_throws_made,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
 Corey Kispert,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Corey Kispert,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Corey Kispert,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Corey Kispert,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Corey Kispert,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
-Dennis Schröder,,Assists,4.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T20:40:00Z
+Corey Kispert,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T20:40:00Z
+Corey Kispert,,player_two_pointers_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
+Dennis Schröder,,player_fg_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Dennis Schröder,,player_fg_made,3.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
 Dennis Schröder,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
-Dennis Schröder,,player_pts_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
+Dennis Schröder,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Dennis Schröder,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Dennis Schröder,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Dennis Schröder,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
+Dennis Schröder,,player_two_pointers_made,2.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
 Dyson Daniels,,Assists,6.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T20:40:00Z
-Dyson Daniels,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
+Dyson Daniels,,player_fg_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Dyson Daniels,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
 Dyson Daniels,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Dyson Daniels,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Dyson Daniels,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Dyson Daniels,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Dyson Daniels,,player_rebs_asts,14.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
+Dyson Daniels,,player_two_pointers_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
+Dyson Daniels,,player_two_pointers_made,3.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Grant Williams,,player_fg_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Grant Williams,,player_free_throws_attempted,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Grant Williams,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
 Grant Williams,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Grant Williams,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Grant Williams,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Grant Williams,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Grant Williams,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
+Grant Williams,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T20:40:00Z
 Grant Williams,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
+Grayson Allen,,player_fg_attempted,10.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Grayson Allen,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Grayson Allen,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Grayson Allen,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
-Grayson Allen,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
+Grayson Allen,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Grayson Allen,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Grayson Allen,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
 Grayson Allen,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
+Jock Landale,,player_fg_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Jock Landale,,player_free_throws_attempted,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
 Jock Landale,,Points,6.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Jock Landale,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Jock Landale,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
@@ -158,51 +240,73 @@ Jock Landale,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_reboun
 Jock Landale,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
 Jock Landale,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
 Jock Landale,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
+Kingston Flemings,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
+Kingston Flemings,,player_fg_made,4.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
 Kingston Flemings,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Kingston Flemings,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Kingston Flemings,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Kingston Flemings,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Kingston Flemings,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
-Kingston Flemings,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
+Luguentz Dort,,player_3_pt_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
 Luguentz Dort,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
+Luguentz Dort,,player_free_throws_made,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
+Luguentz Dort,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Luguentz Dort,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Luguentz Dort,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Luguentz Dort,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Luguentz Dort,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
-Naz Reid,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T20:40:00Z
+Naz Reid,,player_3_pt_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Naz Reid,,player_fg_attempted,16.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Naz Reid,,player_fg_made,7.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
+Naz Reid,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Naz Reid,,Points,18.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Naz Reid,,player_pts_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
-Naz Reid,,player_pts_rebs,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
+Naz Reid,,player_pts_rebs,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Naz Reid,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Naz Reid,,player_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
-Naz Reid,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
-Nickeil Alexander-Walker,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_free_throws_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
 Nickeil Alexander-Walker,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Nickeil Alexander-Walker,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Nickeil Alexander-Walker,,player_pts_rebs,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
-Nickeil Alexander-Walker,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_pts_rebs_asts,29.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Nickeil Alexander-Walker,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_two_pointers_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
 Onyeka Okongwu,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T20:40:00Z
-Onyeka Okongwu,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
+Onyeka Okongwu,,player_fg_attempted,11.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Onyeka Okongwu,,player_fg_made,5.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
+Onyeka Okongwu,,player_free_throws_made,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
 Onyeka Okongwu,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Onyeka Okongwu,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
 Onyeka Okongwu,,player_pts_rebs,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Onyeka Okongwu,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Onyeka Okongwu,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,Assists,1.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T20:40:00Z
+Onyeka Okongwu,,player_two_pointers_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
 Ryan Kalkbrenner,,player_blks_plus_stls,2.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T20:40:00Z
 Ryan Kalkbrenner,,player_blocks,1.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
-Ryan Kalkbrenner,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
+Ryan Kalkbrenner,,player_free_throws_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Ryan Kalkbrenner,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
+Ryan Kalkbrenner,,player_pts_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T20:40:00Z
+Ryan Kalkbrenner,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
+Ryan Kalkbrenner,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Ryan Kalkbrenner,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
+Sion James,,player_fg_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Sion James,,player_personal_fouls,1.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Sion James,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
 Sion James,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
+Sion James,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
+Sion James,,player_two_pointers_made,0.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Tidjane Salaün,,player_fg_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Tidjane Salaün,,player_personal_fouls,1.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Tidjane Salaün,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Tidjane Salaün,,player_pts_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
 Tidjane Salaün,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T20:40:00Z
+Tidjane Salaün,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T20:40:00Z
+Tidjane Salaün,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
+Tidjane Salaün,,player_two_pointers_made,0.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Zuby Ejiofor,,player_free_throws_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Zuby Ejiofor,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
+Zuby Ejiofor,,player_personal_fouls,1.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-26T20:40:00Z
 Zuby Ejiofor,,Points,6.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T20:40:00Z
 Zuby Ejiofor,,player_pts_rebs,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T20:40:00Z
 Zuby Ejiofor,,player_pts_rebs_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T20:40:00Z
@@ -210,46 +314,76 @@ Zuby Ejiofor,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_reboun
 Zuby Ejiofor,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T20:40:00Z
 Zuby Ejiofor,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T20:40:00Z
 Zuby Ejiofor,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T20:40:00Z
-Aaron Nesmith,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+Zuby Ejiofor,,player_two_pointers_made,1.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Brandon Miller,,player_3_pt_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Brandon Miller,,player_fg_made,8.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
+Brandon Miller,,player_free_throws_attempted,4.0,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Brandon Miller,,player_two_pointers_made,5.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Brandon Miller + Corey Kispert,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T20:40:00Z
+Brandon Miller + Nickeil Alexander-Walker,,player_3_pt_made_combo,6.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T20:40:00Z
+Brandon Miller + Nickeil Alexander-Walker,,player_points_combo,44.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Brandon Miller + Onyeka Okongwu,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T20:40:00Z
+Brandon Miller + Onyeka Okongwu,,player_points_combo,37.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Corey Kispert,,player_fg_attempted,10.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Corey Kispert + Grayson Allen,,player_points_combo,28.0,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Corey Kispert + Naz Reid,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T20:40:00Z
+Corey Kispert + Naz Reid,,player_points_combo,32.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Dyson Daniels + Naz Reid,,player_rebounds_combo,17.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T20:40:00Z
+Dyson Daniels + Ryan Kalkbrenner,,player_rebounds_combo,16.0,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T20:40:00Z
+Grayson Allen,,player_3_pt_attempted,7.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Grayson Allen + Onyeka Okongwu,,player_points_combo,30.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Kingston Flemings,,player_fg_attempted,11.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Luguentz Dort,,player_fg_attempted,10.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Naz Reid,,player_free_throws_attempted,3.0,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-26T20:40:00Z
+Naz Reid,,player_two_pointers_attempted,10.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-26T20:40:00Z
+Naz Reid,,player_two_pointers_made,5.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-26T20:40:00Z
+Naz Reid + Nickeil Alexander-Walker,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T20:40:00Z
+Naz Reid + Nickeil Alexander-Walker,,player_points_combo,41.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Naz Reid + Onyeka Okongwu,,player_points_combo,33.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T20:40:00Z
+Naz Reid + Onyeka Okongwu,,player_rebounds_combo,16.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_3_pt_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_fg_attempted,17.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_fg_made,7.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-26T20:40:00Z
+Nickeil Alexander-Walker,,player_free_throws_made,4.0,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-26T20:40:00Z
+Onyeka Okongwu,,player_3_pt_attempted,6.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-26T20:40:00Z
+Onyeka Okongwu + Ryan Kalkbrenner,,player_rebounds_combo,15.0,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T20:40:00Z
+Aaron Nesmith,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
 Aaron Nesmith,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
-Aaron Nesmith,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
+Aaron Nesmith,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Aaron Nesmith,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
-Aaron Nesmith,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
-Aaron Nesmith,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
-Ace Bailey,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T22:10:00Z
+Aaron Nesmith,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
+Aaron Nesmith,,3-PT Made,2.0,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
 Ace Bailey,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
-Ace Bailey,,player_pts_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+Ace Bailey,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Ace Bailey,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Ace Bailey,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
-Ace Bailey,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
 Ace Bailey,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
 Ace Bailey,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T22:10:00Z
-Andrew Nembhard,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
-Andrew Nembhard,,player_pts_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+Andrew Nembhard,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+Andrew Nembhard,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Andrew Nembhard,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
-Andrew Nembhard,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
+Andrew Nembhard,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Andrew Nembhard,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
 Andrew Nembhard,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
 Brice Sensabaugh,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
 Brice Sensabaugh,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Brice Sensabaugh,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Brice Sensabaugh,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
-Brice Sensabaugh,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
-Brice Sensabaugh,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T22:10:00Z
 Brice Sensabaugh,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T22:10:00Z
-Ivica Zubac,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+Ivica Zubac,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
 Ivica Zubac,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
-Ivica Zubac,,player_pts_rebs,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
+Ivica Zubac,,player_pts_rebs,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Ivica Zubac,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Ivica Zubac,,Rebounds,10.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
 Ivica Zubac,,player_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
+Ivica Zubac,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T22:10:00Z
+Jalen Slawson,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T22:10:00Z
 Jalen Slawson,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
 Jalen Slawson,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T22:10:00Z
-Jaren Jackson Jr.,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
-Jaren Jackson Jr.,,player_pts_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+Jaren Jackson Jr.,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+Jaren Jackson Jr.,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Jaren Jackson Jr.,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
-Jaren Jackson Jr.,,player_pts_rebs_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
-Jaren Jackson Jr.,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
+Jaren Jackson Jr.,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Jaren Jackson Jr.,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
 Jaren Jackson Jr.,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T22:10:00Z
 Kelly Oubre Jr.,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
@@ -257,181 +391,289 @@ Kelly Oubre Jr.,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,pl
 Kelly Oubre Jr.,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Kelly Oubre Jr.,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Kelly Oubre Jr.,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
-Keyonte George,,Points,20.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
-Keyonte George,,player_pts_asts,29.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
-Keyonte George,,player_pts_rebs,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
-Keyonte George,,player_pts_rebs_asts,33.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
-Keyonte George,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
+Keyonte George,,Assists,7.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T22:10:00Z
+Keyonte George,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+Keyonte George,,player_pts_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+Keyonte George,,player_pts_rebs,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
+Keyonte George,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Keyonte George,,player_rebs_asts,11.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
-Keyonte George,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
-Lauri Markkanen,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T22:10:00Z
+Lauri Markkanen,,Assists,1.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T22:10:00Z
 Lauri Markkanen,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
 Lauri Markkanen,,player_pts_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
-Lauri Markkanen,,player_pts_rebs,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
-Lauri Markkanen,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
+Lauri Markkanen,,player_pts_rebs,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
+Lauri Markkanen,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Lauri Markkanen,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
-Lauri Markkanen,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
-Lauri Markkanen,,3-PT Made,3.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
+Lauri Markkanen,,3-PT Made,3.0,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
 Lauri Markkanen,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T22:10:00Z
 Obi Toppin,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
-Obi Toppin,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+Obi Toppin,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Obi Toppin,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Obi Toppin,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Obi Toppin,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
+Obi Toppin,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T22:10:00Z
 Obi Toppin,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T22:10:00Z
 Pascal Siakam,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
 Pascal Siakam,,player_pts_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
 Pascal Siakam,,player_pts_rebs,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
 Pascal Siakam,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
 Pascal Siakam,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T22:10:00Z
-Pascal Siakam,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
+T.J. McConnell,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T22:10:00Z
+T.J. McConnell,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T22:10:00Z
+T.J. McConnell,,player_pts_rebs,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T22:10:00Z
+T.J. McConnell,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T22:10:00Z
+T.J. McConnell,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T22:10:00Z
+Aaron Nesmith + Ace Bailey,,player_points_combo,29.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Aaron Nesmith + Keyonte George,,player_points_combo,34.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Aaron Nesmith + Lauri Markkanen,,player_points_combo,34.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Ace Bailey + Andrew Nembhard,,player_points_combo,29.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Andrew Nembhard + Keyonte George,,player_assists_combo,15.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T22:10:00Z
+Andrew Nembhard + Keyonte George,,player_points_combo,34.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Andrew Nembhard + Lauri Markkanen,,player_points_combo,33.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Brice Sensabaugh + Aaron Nesmith,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Keyonte George + Aaron Nesmith,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Keyonte George + Andrew Nembhard,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Keyonte George + Pascal Siakam,,player_points_combo,42.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Lauri Markkanen + Aaron Nesmith,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Lauri Markkanen + Andrew Nembhard,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Lauri Markkanen + Pascal Siakam,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T22:10:00Z
+Lauri Markkanen + Pascal Siakam,,player_points_combo,41.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T22:10:00Z
+Lauri Markkanen + Pascal Siakam,,player_rebounds_combo,12.0,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T22:10:00Z
+Danny Wolf,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T23:10:00Z
 Danny Wolf,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
 Danny Wolf,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Danny Wolf,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Danny Wolf,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Danny Wolf,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
 Danny Wolf,,player_pts_rebs_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
 Danny Wolf,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Danny Wolf,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
+Day'Ron Sharpe,,Assists,3.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T23:10:00Z
 Day'Ron Sharpe,,player_blks_plus_stls,2.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T23:10:00Z
 Day'Ron Sharpe,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
 Day'Ron Sharpe,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Day'Ron Sharpe,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Day'Ron Sharpe,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Day'Ron Sharpe,,Rebounds,9.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Day'Ron Sharpe,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Day'Ron Sharpe,,player_pts_rebs_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
 Day'Ron Sharpe,,player_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Derik Queen,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Derik Queen,,player_pts_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Derik Queen,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Derik Queen,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Derik Queen,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
+Derik Queen,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Derik Queen,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Derik Queen,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Derik Queen,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Derik Queen,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Derik Queen,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
 Derik Queen,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T23:10:00Z
-Egor Dëmin,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Egor Dëmin,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Egor Dëmin,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Egor Dëmin,,player_pts_rebs_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Jalen Green,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Jalen Green,,player_pts_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Jalen Green,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Jalen Green,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Jalen Green,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
-Jalen Green,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Jalen Green,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
-Jeremiah Fears,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T23:10:00Z
+Egor Dëmin,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T23:10:00Z
+Egor Dëmin,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Egor Dëmin,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Egor Dëmin,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Egor Dëmin,,player_pts_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Egor Dëmin,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Jalen Green,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T23:10:00Z
+Jalen Green,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Jalen Green,,player_pts_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Jalen Green,,player_pts_rebs,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Jalen Green,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Jalen Green,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Jalen Green,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
 Jeremiah Fears,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
 Jeremiah Fears,,player_pts_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Jeremiah Fears,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Jeremiah Fears,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Jeremiah Fears,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
-Jeremiah Fears,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Julius Randle,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Julius Randle,,player_pts_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Julius Randle,,player_pts_rebs,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Julius Randle,,player_pts_rebs_asts,34.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Julius Randle,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Jeremiah Fears,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Jeremiah Fears,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Jeremiah Fears,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Julius Randle,,Points,21.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Julius Randle,,player_pts_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Julius Randle,,player_pts_rebs,29.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Julius Randle,,player_pts_rebs_asts,33.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
 Julius Randle,,player_rebs_asts,11.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Julius Randle,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
-Michael Porter Jr.,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Michael Porter Jr.,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Michael Porter Jr.,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Michael Porter Jr.,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Michael Porter Jr.,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
-Michael Porter Jr.,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Michael Porter Jr.,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
-Michael Porter Jr.,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T23:10:00Z
-Mikel Brown Jr.,,Points,18.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Mikel Brown Jr.,,player_pts_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Mikel Brown Jr.,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Mikel Brown Jr.,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Mikel Brown Jr.,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Michael Porter Jr.,,Points,18.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Michael Porter Jr.,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Michael Porter Jr.,,player_pts_rebs,23.0,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Michael Porter Jr.,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Michael Porter Jr.,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,Assists,4.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,Points,17.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,player_pts_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,player_pts_rebs,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
 Mikel Brown Jr.,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
+Mikel Brown Jr.,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T23:10:00Z
+Saddiq Bey,,Assists,1.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T23:10:00Z
 Saddiq Bey,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
 Saddiq Bey,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Saddiq Bey,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Saddiq Bey,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Saddiq Bey,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-26T23:10:00Z
+Saddiq Bey,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Saddiq Bey,,player_pts_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Saddiq Bey,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
 Saddiq Bey,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
-Trey Murphy III,,Points,17.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Trey Murphy III,,player_pts_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
-Trey Murphy III,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Trey Murphy III,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Trey Murphy III,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Trey Murphy III,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-26T23:10:00Z
+Trey Murphy III,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-26T23:10:00Z
+Trey Murphy III,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Trey Murphy III,,player_pts_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Trey Murphy III,,player_pts_rebs,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
+Trey Murphy III,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
 Trey Murphy III,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Trey Murphy III,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T23:10:00Z
+Trey Murphy III,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-26T23:10:00Z
+Yves Missi,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-26T23:10:00Z
 Yves Missi,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
 Yves Missi,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
 Yves Missi,,player_pts_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
-Yves Missi,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
+Yves Missi,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
 Yves Missi,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
-Zion Williamson,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
-Zion Williamson,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
+Yves Missi,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-26T23:10:00Z
+Zion Williamson,,Points,21.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-26T23:10:00Z
+Zion Williamson,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-26T23:10:00Z
 Zion Williamson,,player_pts_rebs,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-26T23:10:00Z
-Zion Williamson,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Zion Williamson,,player_pts_rebs_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-26T23:10:00Z
+Zion Williamson,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-26T23:10:00Z
 Zion Williamson,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-26T23:10:00Z
+Day'Ron Sharpe + Derik Queen,,player_rebounds_combo,16.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T23:10:00Z
+Day'Ron Sharpe + Michael Porter Jr.,,player_rebounds_combo,16.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T23:10:00Z
+Egor Dëmin + Jalen Green,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Egor Dëmin + Michael Porter Jr.,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Julius Randle + Derik Queen,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T23:10:00Z
+Julius Randle + Jalen Green,,player_assists_combo,8.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T23:10:00Z
+Julius Randle + Jalen Green,,player_points_combo,38.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Julius Randle + Jeremiah Fears,,player_assists_combo,10.0,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T23:10:00Z
+Julius Randle + Michael Porter Jr.,,player_points_combo,39.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Julius Randle + Michael Porter Jr.,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-26T23:10:00Z
+Julius Randle + Zion Williamson,,player_points_combo,43.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Jalen Green,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Jalen Green,,player_assists_combo,8.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Jalen Green,,player_points_combo,33.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Jeremiah Fears,,player_assists_combo,10.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Michael Porter Jr.,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Michael Porter Jr.,,player_points_combo,35.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Mikel Brown Jr. + Zion Williamson,,player_points_combo,39.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Trey Murphy III + Jalen Green,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Trey Murphy III + Michael Porter Jr.,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-26T23:10:00Z
+Trey Murphy III + Michael Porter Jr.,,player_points_combo,35.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Trey Murphy III + Zion Williamson,,player_points_combo,39.0,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-26T23:10:00Z
+Desmond Bane + Immanuel Quickley,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T00:10:00Z
+Desmond Bane + Immanuel Quickley,,player_points_combo,38.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+Desmond Bane + Ja'Kobe Walter,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T00:10:00Z
+Desmond Bane + RJ Barrett,,player_points_combo,39.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+Immanuel Quickley + Jalen Suggs,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T00:10:00Z
+Immanuel Quickley + Jalen Suggs,,player_assists_combo,11.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T00:10:00Z
+Immanuel Quickley + Jalen Suggs,,player_points_combo,35.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+Immanuel Quickley + Tristan da Silva,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T00:10:00Z
+Immanuel Quickley + Tristan da Silva,,player_points_combo,32.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+Ja'Kobe Walter + Tristan da Silva,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T00:10:00Z
+Jakob Poeltl + Nikola Vučević,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T00:10:00Z
+Jakob Poeltl + Wendell Carter Jr.,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T00:10:00Z
+Jalen Suggs + Jamal Shead,,player_assists_combo,11.0,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T00:10:00Z
+Jalen Suggs + RJ Barrett,,player_points_combo,36.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+RJ Barrett + Tristan da Silva,,player_points_combo,32.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T00:10:00Z
+Ausar Thompson + Josh Giddey,,player_assists_combo,13.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T01:10:00Z
+Ausar Thompson + Josh Giddey,,player_rebounds_combo,15.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Ausar Thompson + Nic Claxton,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Caleb Martin + Dejounte Murray,,player_assists_combo,7.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T01:10:00Z
+Caleb Martin + Devin Booker,,player_assists_combo,8.0,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T01:10:00Z
+Cooper Flagg + Devin Booker,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Cooper Flagg + Devin Booker,,player_points_combo,58.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Cooper Flagg + Miles Bridges,,player_3_pt_made_combo,3.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Daniel Gafford + Dejounte Murray,,player_points_combo,27.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Daniel Gafford + Khaman Maluach,,player_rebounds_combo,15.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Daniel Gafford + Miles Bridges,,player_points_combo,28.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Daniel Gafford + Miles Bridges,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Daniss Jenkins + Matas Buzelis,,player_points_combo,30.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Daniss Jenkins + Norman Powell,,player_3_pt_made_combo,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Daniss Jenkins + Norman Powell,,player_points_combo,38.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Dejounte Murray + Morez Johnson Jr.,,player_points_combo,27.0,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Dejounte Murray + Zaccharie Risacher,,player_points_combo,27.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Duncan Robinson + Matas Buzelis,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Duncan Robinson + Matas Buzelis,,player_points_combo,29.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Duncan Robinson + Norman Powell,,player_3_pt_made_combo,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Isaiah Joe + Matas Buzelis,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+Isaiah Joe + Matas Buzelis,,player_points_combo,29.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Isaiah Joe + Norman Powell,,player_3_pt_made_combo,5.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T01:10:00Z
+John Collins + Josh Giddey,,player_rebounds_combo,13.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+John Collins + Nic Claxton,,player_rebounds_combo,12.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Khaman Maluach + Morez Johnson Jr.,,player_rebounds_combo,14.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Miles Bridges + Morez Johnson Jr.,,player_points_combo,28.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Miles Bridges + Morez Johnson Jr.,,player_rebounds_combo,13.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T01:10:00Z
+Miles Bridges + Zaccharie Risacher,,player_points_combo,28.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T01:10:00Z
+Aaron Gordon + Cam Spencer,,player_points_combo,29.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Aaron Gordon + Cedric Coward,,player_points_combo,33.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Aaron Gordon + Cedric Coward,,player_rebounds_combo,13.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T03:40:00Z
+Aaron Gordon + Zach Edey,,player_rebounds_combo,13.5,NBA,False,False,False,standard,STANDARD,player_rebounds_combo,2026-12-27T03:40:00Z
+Brandon Ingram + Cam Spencer,,player_points_combo,34.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Brandon Ingram + Cameron Boozer,,player_points_combo,31.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Brandon Ingram + Cedric Coward,,player_assists_combo,6.5,NBA,False,False,False,standard,STANDARD,player_assists_combo,2026-12-27T03:40:00Z
+Brandon Ingram + Cedric Coward,,player_points_combo,38.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Cam Spencer + Keaton Wagler,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T03:40:00Z
+Cam Spencer + Keaton Wagler,,player_points_combo,30.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Cameron Boozer + Keaton Wagler,,player_points_combo,27.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Cedric Coward + Keaton Wagler,,player_3_pt_made_combo,4.0,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T03:40:00Z
+Cedric Coward + Keaton Wagler,,player_points_combo,34.5,NBA,False,False,False,standard,STANDARD,player_points_combo,2026-12-27T03:40:00Z
+Jerami Grant + Keaton Wagler,,player_3_pt_made_combo,3.5,NBA,False,False,False,standard,STANDARD,player_3_pt_made_combo,2026-12-27T03:40:00Z
 Allen Graves,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Allen Graves,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Allen Graves,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Allen Graves,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Allen Graves,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Allen Graves,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Anthony Black,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-27T00:10:00Z
+Allen Graves,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T00:10:00Z
 Anthony Black,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Anthony Black,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Anthony Black,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Anthony Black,,player_pts_rebs_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Anthony Black,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
 Anthony Black,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_blks_plus_stls,2.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+Collin Murray-Boyles,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T00:10:00Z
 Desmond Bane,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T00:10:00Z
 Desmond Bane,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-27T00:10:00Z
-Desmond Bane,,Points,20.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-Desmond Bane,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Desmond Bane,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Desmond Bane,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Desmond Bane,,player_pts_rebs,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Desmond Bane,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Desmond Bane,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Desmond Bane,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
-Desmond Bane,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Desmond Bane,,3-PT Made,3.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
-Immanuel Quickley,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-Immanuel Quickley,,player_pts_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Immanuel Quickley,,player_pts_rebs,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Immanuel Quickley,,player_pts_rebs_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Desmond Bane,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+Immanuel Quickley,,Points,18.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Immanuel Quickley,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Immanuel Quickley,,player_pts_rebs,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Immanuel Quickley,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Immanuel Quickley,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
-Immanuel Quickley,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Immanuel Quickley,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
+Immanuel Quickley,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 Ja'Kobe Walter,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Ja'Kobe Walter,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Ja'Kobe Walter,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Ja'Kobe Walter,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Ja'Kobe Walter,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Ja'Kobe Walter,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
 Ja'Kobe Walter,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 Jakob Poeltl,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Jakob Poeltl,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Jakob Poeltl,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Jakob Poeltl,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Jakob Poeltl,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
-Jakob Poeltl,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+Jakob Poeltl,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Jakob Poeltl,,player_pts_rebs_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Jakob Poeltl,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
+Jakob Poeltl,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 Jalen Suggs,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-Jalen Suggs,,player_pts_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Jalen Suggs,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Jalen Suggs,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Jalen Suggs,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Jalen Suggs,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
 Jalen Suggs,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Jalen Suggs,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
-Jalen Suggs,,player_turnovers,3.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T00:10:00Z
-Jamal Shead,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-Jamal Shead,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Jamal Shead,,Assists,5.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T00:10:00Z
+Jamal Shead,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T00:10:00Z
+Jamal Shead,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Jamal Shead,,player_pts_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Jamal Shead,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Jamal Shead,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Jamal Shead,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Jamison Battle,,player_blks_plus_stls,0.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T00:10:00Z
+Jamal Shead,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Jamal Shead,,player_rebs_asts,8.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 Jamison Battle,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Jamison Battle,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Jamison Battle,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Jamison Battle,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Jamison Battle,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
+Jamison Battle,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T00:10:00Z
 Jamison Battle,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
 Jamison Battle,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T00:10:00Z
-Kevin Porter Jr.,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-Kevin Porter Jr.,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Kevin Porter Jr.,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Kevin Porter Jr.,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Kevin Porter Jr.,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+Kevin Porter Jr.,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T00:10:00Z
+Kevin Porter Jr.,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Kevin Porter Jr.,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+Kevin Porter Jr.,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Kevin Porter Jr.,,player_pts_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Kevin Porter Jr.,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
 Nikola Vučević,,player_blocks,0.5,NBA,False,False,False,standard,STANDARD,player_blocks,2026-12-27T00:10:00Z
 Nikola Vučević,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
@@ -440,89 +682,114 @@ Nikola Vučević,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,p
 Nikola Vučević,,player_pts_rebs_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
 Nikola Vučević,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
 Nikola Vučević,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+RJ Barrett,,Assists,3.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T00:10:00Z
 RJ Barrett,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
-RJ Barrett,,player_pts_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-RJ Barrett,,player_pts_rebs,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-RJ Barrett,,player_pts_rebs_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-RJ Barrett,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
+RJ Barrett,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
+RJ Barrett,,player_pts_rebs,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+RJ Barrett,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+RJ Barrett,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
+RJ Barrett,,player_rebs_asts,9.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 RJ Barrett,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
-Tristan da Silva,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
+Tristan da Silva,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Tristan da Silva,,player_pts_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
 Tristan da Silva,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
-Tristan da Silva,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Tristan da Silva,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
-Tristan da Silva,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Tristan da Silva,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T00:10:00Z
-Tristan da Silva,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
+Tristan da Silva,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
+Tristan da Silva,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
 Wendell Carter Jr.,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T00:10:00Z
 Wendell Carter Jr.,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T00:10:00Z
 Wendell Carter Jr.,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T00:10:00Z
-Wendell Carter Jr.,,player_pts_rebs,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
+Wendell Carter Jr.,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T00:10:00Z
 Wendell Carter Jr.,,player_pts_rebs_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T00:10:00Z
-Wendell Carter Jr.,,Rebounds,8.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
+Wendell Carter Jr.,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T00:10:00Z
 Wendell Carter Jr.,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T00:10:00Z
-Wendell Carter Jr.,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T00:10:00Z
+Wendell Carter Jr.,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T00:10:00Z
+Ausar Thompson,,Assists,5.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T01:10:00Z
 Ausar Thompson,,player_blks_plus_stls,2.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T01:10:00Z
 Ausar Thompson,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Ausar Thompson,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Ausar Thompson,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Ausar Thompson,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Ausar Thompson,,Rebounds,8.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
-Ausar Thompson,,player_rebs_asts,14.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Ausar Thompson,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Ausar Thompson,,player_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Ausar Thompson,,player_steals,1.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T01:10:00Z
+Ausar Thompson,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T01:10:00Z
+Caleb Martin,,player_3_pt_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T01:10:00Z
+Caleb Martin,,player_fg_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Caleb Martin,,player_fg_made,3.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
+Caleb Martin,,player_free_throws_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T01:10:00Z
+Caleb Martin,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T01:10:00Z
+Caleb Martin,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-27T01:10:00Z
 Caleb Martin,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Caleb Martin,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Caleb Martin,,player_pts_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Caleb Martin,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Caleb Martin,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Caleb Martin,,player_pts_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Caleb Martin,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Caleb Martin,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
+Cooper Flagg,,player_3_pt_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T01:10:00Z
+Cooper Flagg,,Assists,8.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T01:10:00Z
+Cooper Flagg,,player_fg_attempted,20.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Cooper Flagg,,player_fg_made,9.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
+Cooper Flagg,,player_free_throws_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T01:10:00Z
+Cooper Flagg,,player_free_throws_made,6.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T01:10:00Z
 Cooper Flagg,,Points,29.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Cooper Flagg,,player_pts_asts,37.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
-Cooper Flagg,,player_pts_rebs,35.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Cooper Flagg,,player_pts_asts,38.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Cooper Flagg,,player_pts_rebs,36.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Cooper Flagg,,player_pts_rebs_asts,45.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Cooper Flagg,,player_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
-Cooper Flagg,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
-Daniel Gafford,,Assists,2.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T01:10:00Z
+Cooper Flagg,,player_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Cooper Flagg,,player_two_pointers_attempted,14.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Cooper Flagg,,player_two_pointers_made,7.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-27T01:10:00Z
+Daniel Gafford,,player_fg_attempted,9.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Daniel Gafford,,player_free_throws_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T01:10:00Z
+Daniel Gafford,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-27T01:10:00Z
 Daniel Gafford,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Daniel Gafford,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Daniel Gafford,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Daniel Gafford,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Daniel Gafford,,Rebounds,8.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Daniel Gafford,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Daniel Gafford,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T01:10:00Z
+Daniel Gafford,,player_two_pointers_attempted,7.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Daniel Gafford,,player_two_pointers_made,5.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-27T01:10:00Z
 Daniss Jenkins,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Daniss Jenkins,,player_pts_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
-Daniss Jenkins,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Daniss Jenkins,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Daniss Jenkins,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Daniss Jenkins,,player_pts_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Daniss Jenkins,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Daniss Jenkins,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Daniss Jenkins,,player_turnovers,1.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T01:10:00Z
+Dejounte Murray,,player_fg_attempted,12.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Dejounte Murray,,player_fg_made,5.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
 Dejounte Murray,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Dejounte Murray,,player_pts_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Dejounte Murray,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Dejounte Murray,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Dejounte Murray,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Dejounte Murray,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Dejounte Murray,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T01:10:00Z
+Dejounte Murray,,player_two_pointers_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Devin Booker,,player_3_pt_attempted,6.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T01:10:00Z
+Devin Booker,,player_fg_attempted,22.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Devin Booker,,player_fg_made,9.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
+Devin Booker,,player_free_throws_attempted,9.0,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T01:10:00Z
+Devin Booker,,player_free_throws_made,7.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T01:10:00Z
 Devin Booker,,Points,29.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Devin Booker,,player_pts_asts,34.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
-Devin Booker,,player_pts_asts,35.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Devin Booker,,player_pts_rebs,33.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Devin Booker,,player_pts_rebs_asts,38.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Devin Booker,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
-Duncan Robinson,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Devin Booker,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
+Devin Booker,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Devin Booker,,player_two_pointers_attempted,15.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Devin Booker,,player_two_pointers_made,7.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-27T01:10:00Z
+Duncan Robinson,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Duncan Robinson,,player_pts_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Duncan Robinson,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Duncan Robinson,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
 Duncan Robinson,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Duncan Robinson,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
+Duncan Robinson,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Isaac Okoro,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Isaac Okoro,,player_pts_rebs,9.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Isaac Okoro,,player_pts_rebs_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Isaac Okoro,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Isaac Okoro,,player_pts_rebs,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Isaac Okoro,,player_pts_rebs_asts,11.0,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
 Isaac Okoro,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
-Isaiah Joe,,Points,13.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Isaiah Joe,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Isaiah Joe,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Isaiah Joe,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Isaiah Joe,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Isaiah Joe,,player_pts_rebs_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Isaiah Joe,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
-Isaiah Joe,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
+Isaiah Joe,,player_rebs_asts,6.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 John Collins,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T01:10:00Z
 John Collins,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 John Collins,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
@@ -530,89 +797,185 @@ John Collins,,player_pts_rebs,20.5,NBA,False,False,False,standard,STANDARD,playe
 John Collins,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
 John Collins,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 John Collins,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T01:10:00Z
-John Collins,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
+Jordan Goodwin,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Jordan Goodwin,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Jordan Goodwin,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
 Josh Giddey,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Josh Giddey,,player_pts_asts,20.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Josh Giddey,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Josh Giddey,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Josh Giddey,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
-Josh Giddey,,player_rebs_asts,16.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Josh Giddey,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Josh Giddey,,player_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Josh Giddey,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T01:10:00Z
+Kevin Huerter,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Kevin Huerter,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Kevin Huerter,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Kevin Huerter,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Kevin Huerter,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
+Kevin Huerter,,player_rebs_asts,7.0,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Khaman Maluach,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T01:10:00Z
-Khaman Maluach,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Khaman Maluach,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Khaman Maluach,,player_fg_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Khaman Maluach,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Khaman Maluach,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Khaman Maluach,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Khaman Maluach,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Khaman Maluach,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Khaman Maluach,,player_two_pointers_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
 Matas Buzelis,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T01:10:00Z
-Matas Buzelis,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Matas Buzelis,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
-Matas Buzelis,,player_pts_rebs,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Matas Buzelis,,player_pts_rebs_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Matas Buzelis,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
-Matas Buzelis,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Matas Buzelis,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Matas Buzelis,,player_pts_asts,16.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Matas Buzelis,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Matas Buzelis,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Matas Buzelis,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Matas Buzelis,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T01:10:00Z
+Miles Bridges,,player_3_pt_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T01:10:00Z
 Miles Bridges,,player_blks_plus_stls,1.5,NBA,False,False,False,standard,STANDARD,player_blks_plus_stls,2026-12-27T01:10:00Z
+Miles Bridges,,player_fg_attempted,13.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Miles Bridges,,player_fg_made,6.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
+Miles Bridges,,player_free_throws_attempted,2.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T01:10:00Z
 Miles Bridges,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Miles Bridges,,player_pts_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Miles Bridges,,player_pts_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Miles Bridges,,player_pts_rebs,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Miles Bridges,,player_pts_rebs_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Miles Bridges,,player_pts_rebs_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Miles Bridges,,Rebounds,5.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Miles Bridges,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
-Morez Johnson Jr.,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Miles Bridges,,player_two_pointers_attempted,7.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,player_3_pt_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,player_fg_attempted,9.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,player_free_throws_made,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Morez Johnson Jr.,,player_pts_asts,14.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Morez Johnson Jr.,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
 Morez Johnson Jr.,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Morez Johnson Jr.,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Morez Johnson Jr.,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,player_two_pointers_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Morez Johnson Jr.,,player_two_pointers_made,4.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-27T01:10:00Z
+Nic Claxton,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Nic Claxton,,player_pts_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Nic Claxton,,player_pts_rebs,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Nic Claxton,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Nic Claxton,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
+Nic Claxton,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Norman Powell,,Points,22.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
-Norman Powell,,player_pts_asts,25.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Norman Powell,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Norman Powell,,player_pts_rebs,25.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Norman Powell,,player_pts_rebs_asts,28.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Norman Powell,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
 Norman Powell,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Norman Powell,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Norman Powell,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
+Norman Powell,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T01:10:00Z
+Oso Ighodaro,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Oso Ighodaro,,player_pts_rebs,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Oso Ighodaro,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Oso Ighodaro,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
+Oso Ighodaro,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Paul Reed,,Points,10.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Paul Reed,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Paul Reed,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Paul Reed,,player_pts_rebs_asts,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Paul Reed,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
+Paul Reed,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Ryan Dunn,,player_pts_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
-Ryan Dunn,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Ryan Dunn,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
 Ryan Dunn,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T01:10:00Z
-Zaccharie Risacher,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Santi Aldama,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
+Santi Aldama,,player_pts_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Santi Aldama,,player_pts_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
+Santi Aldama,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
+Santi Aldama,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Santi Aldama,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Zaccharie Risacher,,player_fg_attempted,10.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T01:10:00Z
+Zaccharie Risacher,,player_fg_made,4.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T01:10:00Z
 Zaccharie Risacher,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T01:10:00Z
 Zaccharie Risacher,,player_pts_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T01:10:00Z
 Zaccharie Risacher,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T01:10:00Z
-Zaccharie Risacher,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
+Zaccharie Risacher,,player_pts_rebs_asts,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T01:10:00Z
 Zaccharie Risacher,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T01:10:00Z
 Zaccharie Risacher,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T01:10:00Z
+Zaccharie Risacher,,player_two_pointers_attempted,5.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T01:10:00Z
+Aaron Gordon,,player_3_pt_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T03:30:00Z
+Aaron Gordon,,player_fg_attempted,9.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T03:30:00Z
+Aaron Gordon,,player_fg_made,4.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T03:30:00Z
+Aaron Gordon,,player_free_throws_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T03:30:00Z
+Baba Miller,,player_pts_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Baba Miller,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Baba Miller,,player_pts_rebs,14.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Baba Miller,,player_pts_rebs_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Baba Miller,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
+Baba Miller,,player_rebs_asts,6.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
+Brandon Ingram,,Assists,3.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T03:30:00Z
+Brandon Ingram,,player_fg_attempted,15.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T03:30:00Z
+Brandon Ingram,,player_fg_made,6.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T03:30:00Z
+Brandon Ingram,,player_free_throws_attempted,4.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T03:30:00Z
+Brandon Ingram,,player_free_throws_made,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T03:30:00Z
 Brandon Ingram,,player_turnovers,2.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T03:30:00Z
-Cam Spencer,,Points,16.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
-Cam Spencer,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
-Cam Spencer,,player_pts_rebs,20.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
-Cam Spencer,,player_pts_rebs_asts,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Brandon Ingram,,player_two_pointers_attempted,11.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T03:30:00Z
+Brandon Ingram,,player_two_pointers_made,5.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_made,2026-12-27T03:30:00Z
+Brook Lopez,,player_fg_attempted,8.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T03:30:00Z
+Cam Spencer,,player_3_pt_attempted,6.0,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T03:30:00Z
+Cam Spencer,,Assists,6.5,NBA,False,False,False,standard,STANDARD,player_assists,2026-12-27T03:30:00Z
+Cam Spencer,,player_fg_attempted,12.0,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T03:30:00Z
+Cam Spencer,,player_fg_made,5.5,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T03:30:00Z
+Cam Spencer,,player_free_throws_attempted,2.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T03:30:00Z
+Cam Spencer,,player_free_throws_made,2.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T03:30:00Z
+Cam Spencer,,Points,15.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Cam Spencer,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Cam Spencer,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Cam Spencer,,player_pts_rebs_asts,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
 Cam Spencer,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
 Cam Spencer,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
-Cam Spencer,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T03:30:00Z
-Cedric Coward,,Points,20.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
-Cedric Coward,,player_pts_asts,23.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
-Cedric Coward,,player_pts_asts,24.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
-Cedric Coward,,player_pts_rebs,27.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
-Cedric Coward,,player_pts_rebs_asts,31.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Cameron Boozer,,Points,12.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Cameron Boozer,,player_pts_asts,15.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Cameron Boozer,,player_pts_rebs,18.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Cameron Boozer,,player_pts_rebs_asts,21.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Cameron Boozer,,player_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
+Cedric Coward,,player_3_pt_attempted,7.5,NBA,False,False,False,standard,STANDARD,player_3_pt_attempted,2026-12-27T03:30:00Z
+Cedric Coward,,player_fg_attempted,15.5,NBA,False,False,False,standard,STANDARD,player_fg_attempted,2026-12-27T03:30:00Z
+Cedric Coward,,player_fg_made,7.0,NBA,False,False,False,standard,STANDARD,player_fg_made,2026-12-27T03:30:00Z
+Cedric Coward,,player_free_throws_attempted,3.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T03:30:00Z
+Cedric Coward,,player_free_throws_made,2.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T03:30:00Z
+Cedric Coward,,Points,19.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Cedric Coward,,player_pts_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Cedric Coward,,player_pts_rebs,26.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Cedric Coward,,player_pts_rebs_asts,30.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
 Cedric Coward,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
 Cedric Coward,,player_rebs_asts,10.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
 Cedric Coward,,3-PT Made,2.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T03:30:00Z
+Cedric Coward,,player_two_pointers_attempted,8.0,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T03:30:00Z
+Jaylen Wells,,player_free_throws_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_attempted,2026-12-27T03:30:00Z
+Jaylen Wells,,player_free_throws_made,0.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T03:30:00Z
 Jaylen Wells,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
-Jaylen Wells,,player_pts_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Jaylen Wells,,player_pts_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
 Jaylen Wells,,player_pts_rebs,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
-Jaylen Wells,,player_pts_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Jaylen Wells,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
 Jaylen Wells,,player_steals,0.5,NBA,False,False,False,standard,STANDARD,player_steals,2026-12-27T03:30:00Z
-Jaylen Wells,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T03:30:00Z
 Jaylen Wells,,player_turnovers,0.5,NBA,False,False,False,standard,STANDARD,player_turnovers,2026-12-27T03:30:00Z
-Kris Murray,,player_pts_rebs_asts,9.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
-Kris Murray,,Rebounds,3.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
+Jaylen Wells,,player_two_pointers_attempted,2.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T03:30:00Z
+Jerami Grant,,Points,11.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Jerami Grant,,player_pts_rebs,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Jerami Grant,,3-PT Made,1.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T03:30:00Z
+Keaton Wagler,,Points,14.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Keaton Wagler,,player_pts_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Keaton Wagler,,player_pts_rebs,19.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Keaton Wagler,,player_pts_rebs_asts,22.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Kobe Sanders,,Points,8.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Kobe Sanders,,player_pts_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Kobe Sanders,,player_pts_rebs,10.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Kobe Sanders,,player_pts_rebs_asts,13.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Kobe Sanders,,Rebounds,2.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
+Kris Murray,,Points,5.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Kris Murray,,player_pts_asts,7.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
+Kris Murray,,player_pts_rebs,9.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Kris Murray,,player_pts_rebs_asts,11.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
 Kris Murray,,3-PT Made,0.5,NBA,False,False,False,standard,STANDARD,player_three_pointers,2026-12-27T03:30:00Z
+Kris Murray,,player_two_pointers_attempted,1.5,NBA,False,False,False,standard,STANDARD,player_two_pointers_attempted,2026-12-27T03:30:00Z
+Yanic Konan Niederhäuser,,Points,7.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
+Yanic Konan Niederhäuser,,player_pts_rebs,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Yanic Konan Niederhäuser,,player_pts_rebs_asts,12.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
+Yanic Konan Niederhäuser,,Rebounds,4.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
+Yanic Konan Niederhäuser,,player_rebs_asts,5.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
+Zach Edey,,player_free_throws_made,1.5,NBA,False,False,False,standard,STANDARD,player_free_throws_made,2026-12-27T03:30:00Z
+Zach Edey,,player_personal_fouls,2.5,NBA,False,False,False,standard,STANDARD,player_personal_fouls,2026-12-27T03:30:00Z
 Zach Edey,,Points,9.5,NBA,False,False,False,standard,STANDARD,player_points,2026-12-27T03:30:00Z
 Zach Edey,,player_pts_asts,10.5,NBA,False,False,False,standard,STANDARD,player_pts_asts,2026-12-27T03:30:00Z
-Zach Edey,,player_pts_rebs,16.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
+Zach Edey,,player_pts_rebs,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs,2026-12-27T03:30:00Z
 Zach Edey,,player_pts_rebs_asts,17.5,NBA,False,False,False,standard,STANDARD,player_pts_rebs_asts,2026-12-27T03:30:00Z
-Zach Edey,,Rebounds,6.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
 Zach Edey,,Rebounds,7.5,NBA,False,False,False,standard,STANDARD,player_rebounds,2026-12-27T03:30:00Z
-Zach Edey,,player_rebs_asts,8.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
+Zach Edey,,player_rebs_asts,7.5,NBA,False,False,False,standard,STANDARD,player_rebs_asts,2026-12-27T03:30:00Z
