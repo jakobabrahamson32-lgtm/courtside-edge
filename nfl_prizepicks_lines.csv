@@ -4,31 +4,31 @@ Chase Brown,,Rushing Attempts,11.5,2027-01-01T01:16:00Z
 Derrick Henry,,Receiving Yards,7.5,2027-01-01T01:16:00Z
 Derrick Henry,,Receptions,1.5,2027-01-01T01:16:00Z
 Drew Sample,,Receiving Yards,11.5,2027-01-01T01:16:00Z
-Drew Sample,,Receptions,1.5,2027-01-01T01:16:00Z
 Ja'Kobi Lane,,Receiving Yards,41.5,2027-01-01T01:16:00Z
 Ja'Kobi Lane,,Receptions,3.5,2027-01-01T01:16:00Z
-Ja'Marr Chase,,Receiving Yards,89.5,2027-01-01T01:16:00Z
+Ja'Marr Chase,,Receiving Yards,87.5,2027-01-01T01:16:00Z
 Jack Endries,,Receiving Yards,8.5,2027-01-01T01:16:00Z
 Jacoby Brissett,,Passing Attempts,32.5,2027-01-01T01:16:00Z
 Jacoby Brissett,,Passing Completions,20.5,2027-01-01T01:16:00Z
-Jacoby Brissett,,Passing Yards,238.5,2027-01-01T01:16:00Z
+Jacoby Brissett,,Passing Yards,236.5,2027-01-01T01:16:00Z
 Joe Burrow,,Passing Attempts,34.5,2027-01-01T01:16:00Z
 Joe Burrow,,Passing Completions,25.5,2027-01-01T01:16:00Z
-Joe Burrow,,Passing Yards,287.5,2027-01-01T01:16:00Z
-Justice Hill,,Receiving Yards,14.5,2027-01-01T01:16:00Z
+Joe Burrow,,Passing TDs,2.5,2027-01-01T01:16:00Z
+Joe Burrow,,Passing Yards,280.5,2027-01-01T01:16:00Z
+Justice Hill,,Receiving Yards,15.5,2027-01-01T01:16:00Z
 Justice Hill,,Receptions,2.5,2027-01-01T01:16:00Z
-Mark Andrews,,Receiving Yards,26.5,2027-01-01T01:16:00Z
-Matt Hibner,,Receiving Yards,11.5,2027-01-01T01:16:00Z
+Mark Andrews,,Receiving Yards,25.5,2027-01-01T01:16:00Z
+Matt Hibner,,Receiving Yards,12.5,2027-01-01T01:16:00Z
 Mike Gesicki,,Receiving Yards,23.5,2027-01-01T01:16:00Z
 Samaje Perine,,Receiving Yards,12.5,2027-01-01T01:16:00Z
 Samaje Perine,,Rushing Attempts,9.5,2027-01-01T01:16:00Z
-Tee Higgins,,Receiving Yards,66.5,2027-01-01T01:16:00Z
+Tee Higgins,,Receiving Yards,65.5,2027-01-01T01:16:00Z
 Tee Higgins,,Receptions,4.5,2027-01-01T01:16:00Z
 Zay Flowers,,Receiving Yards,75.5,2027-01-01T01:16:00Z
 Antonio Williams,,Receiving Yards,49.5,2027-01-02T21:31:00Z
-Antonio Williams,,Receptions,4.5,2027-01-02T21:31:00Z
 Austin Ekeler,,Receiving Yards,8.5,2027-01-02T21:31:00Z
-Bhayshul Tuten,,Receiving Yards,8.5,2027-01-02T21:31:00Z
+Austin Ekeler,,Receptions,1.5,2027-01-02T21:31:00Z
+Bhayshul Tuten,,Receiving Yards,9.5,2027-01-02T21:31:00Z
 Bhayshul Tuten,,Receptions,1.5,2027-01-02T21:31:00Z
 Bhayshul Tuten,,Rushing Attempts,14.5,2027-01-02T21:31:00Z
 Brenton Strange,,Receiving Yards,34.5,2027-01-02T21:31:00Z
@@ -42,20 +42,19 @@ Jayden Daniels,,Passing Yards,212.5,2027-01-02T21:31:00Z
 Parker Washington,,Receiving Yards,72.5,2027-01-02T21:31:00Z
 Rachaad White,,Receiving Yards,5.5,2027-01-02T21:31:00Z
 Stefon Diggs,,Receiving Yards,41.5,2027-01-02T21:31:00Z
-Stefon Diggs,,Receiving Yards,42.5,2027-01-02T21:31:00Z
 Trevor Lawrence,,Passing Attempts,29.5,2027-01-02T21:31:00Z
 Trevor Lawrence,,Passing Completions,19.5,2027-01-02T21:31:00Z
 Trevor Lawrence,,Passing Yards,240.5,2027-01-02T21:31:00Z
 Charlie Kolar,,Receiving Yards,21.5,2027-01-03T01:01:00Z
 Charlie Kolar,,Receptions,2.5,2027-01-03T01:01:00Z
 Cyrus Allen,,Receiving Yards,14.5,2027-01-03T01:01:00Z
-David Njoku,,Receiving Yards,23.5,2027-01-03T01:01:00Z
+David Njoku,,Receiving Yards,24.5,2027-01-03T01:01:00Z
 Emmett Johnson,,Receiving Yards,10.5,2027-01-03T01:01:00Z
 Emmett Johnson,,Rushing Attempts,4.5,2027-01-03T01:01:00Z
-Josh Downs,,Receiving Yards,36.5,2027-01-03T01:01:00Z
+Josh Downs,,Receiving Yards,37.5,2027-01-03T01:01:00Z
 Justin Herbert,,Passing Attempts,33.5,2027-01-03T01:01:00Z
 Justin Herbert,,Passing Completions,20.5,2027-01-03T01:01:00Z
-Justin Herbert,,Passing Yards,218.5,2027-01-03T01:01:00Z
+Justin Herbert,,Passing Yards,217.5,2027-01-03T01:01:00Z
 Kenneth Walker III,,Receiving Yards,15.5,2027-01-03T01:01:00Z
 Kenneth Walker III,,Receptions,2.5,2027-01-03T01:01:00Z
 Kenneth Walker III,,Rushing Attempts,19.5,2027-01-03T01:01:00Z
@@ -67,63 +66,64 @@ Omarion Hampton,,Receiving Yards,9.5,2027-01-03T01:01:00Z
 Omarion Hampton,,Rushing Attempts,14.5,2027-01-03T01:01:00Z
 Patrick Mahomes,,Passing Attempts,32.5,2027-01-03T01:01:00Z
 Patrick Mahomes,,Passing Completions,20.5,2027-01-03T01:01:00Z
-Patrick Mahomes,,Passing Yards,240.5,2027-01-03T01:01:00Z
+Patrick Mahomes,,Passing Yards,238.5,2027-01-03T01:01:00Z
 Quentin Johnston,,Receiving Yards,45.5,2027-01-03T01:01:00Z
 Quentin Johnston,,Receptions,3.5,2027-01-03T01:01:00Z
 Rashee Rice,,Receiving Yards,42.5,2027-01-03T01:01:00Z
 Rashee Rice,,Receptions,4.0,2027-01-03T01:01:00Z
-Travis Kelce,,Receiving Yards,56.5,2027-01-03T01:01:00Z
+Travis Kelce,,Receiving Yards,55.5,2027-01-03T01:01:00Z
 Travis Kelce,,Receptions,4.5,2027-01-03T01:01:00Z
-Xavier Worthy,,Receiving Yards,10.5,2027-01-03T01:01:00Z
+Xavier Worthy,,Receiving Yards,9.5,2027-01-03T01:01:00Z
 AJ Barner,,Receiving Yards,22.5,2027-01-03T18:01:00Z
 Aaron Jones Sr.,,Receiving Yards,15.5,2027-01-03T18:01:00Z
 Aaron Jones Sr.,,Receptions,2.5,2027-01-03T18:01:00Z
-Adonai Mitchell,,Receiving Yards,17.5,2027-01-03T18:01:00Z
-Alvin Kamara,,Receiving Yards,5.5,2027-01-03T18:01:00Z
+Adonai Mitchell,,Receiving Yards,16.5,2027-01-03T18:01:00Z
+Alvin Kamara,,Receiving Yards,3.5,2027-01-03T18:01:00Z
 Anthony Gould,,Receiving Yards,27.5,2027-01-03T18:01:00Z
 Anthony Gould,,Receptions,2.5,2027-01-03T18:01:00Z
-Anthony Richardson Sr.,,Passing Yards,190.5,2027-01-03T18:01:00Z
+Anthony Richardson Sr.,,Passing TDs,0.5,2027-01-03T18:01:00Z
 Ashton Dulin,,Receiving Yards,8.5,2027-01-03T18:01:00Z
-Audric Estime,,Receiving Yards,8.5,2027-01-03T18:01:00Z
-Audric Estime,,Receptions,1.5,2027-01-03T18:01:00Z
-Baker Mayfield,,Passing Yards,208.5,2027-01-03T18:01:00Z
+Audric Estime,,Receiving Yards,9.5,2027-01-03T18:01:00Z
+Baker Mayfield,,Passing Yards,192.5,2027-01-03T18:01:00Z
 Bijan Robinson,,Receiving Yards,21.5,2027-01-03T18:01:00Z
 Blake Corum,,Receiving Yards,9.5,2027-01-03T18:01:00Z
 Braelon Allen,,Receiving Yards,4.5,2027-01-03T18:01:00Z
 Breece Hall,,Receiving Yards,12.5,2027-01-03T18:01:00Z
 Bryce Young,,Passing Attempts,34.5,2027-01-03T18:01:00Z
-Bryce Young,,Passing Yards,243.5,2027-01-03T18:01:00Z
+Bryce Young,,Passing Completions,21.5,2027-01-03T18:01:00Z
+Bryce Young,,Passing Yards,242.5,2027-01-03T18:01:00Z
 Cade Klubnik,,Passing Yards,180.5,2027-01-03T18:01:00Z
 Cade Otton,,Receiving Yards,26.5,2027-01-03T18:01:00Z
 Cade Otton,,Receptions,2.5,2027-01-03T18:01:00Z
-Caleb Douglas,,Receiving Yards,44.5,2027-01-03T18:01:00Z
+Caleb Douglas,,Receiving Yards,45.5,2027-01-03T18:01:00Z
 Cam Ward,,Passing Yards,220.5,2027-01-03T18:01:00Z
 Carnell Tate,,Receiving Yards,61.5,2027-01-03T18:01:00Z
 Carnell Tate,,Receptions,5.5,2027-01-03T18:01:00Z
 Chris Bell,,Receiving Yards,25.5,2027-01-03T18:01:00Z
-Chris Godwin Jr.,,Receiving Yards,21.5,2027-01-03T18:01:00Z
+Chris Godwin Jr.,,Receiving Yards,22.5,2027-01-03T18:01:00Z
 Chris Godwin Jr.,,Receptions,2.5,2027-01-03T18:01:00Z
 Chris Olave,,Receiving Yards,73.5,2027-01-03T18:01:00Z
 Chris Olave,,Receptions,5.5,2027-01-03T18:01:00Z
-Chuba Hubbard,,Receiving Yards,18.5,2027-01-03T18:01:00Z
+Chuba Hubbard,,Receiving Yards,17.5,2027-01-03T18:01:00Z
 Chuba Hubbard,,Rushing Attempts,18.5,2027-01-03T18:01:00Z
-Colby Parkinson,,Receiving Yards,33.5,2027-01-03T18:01:00Z
+Colby Parkinson,,Receiving Yards,34.5,2027-01-03T18:01:00Z
 Cooper Kupp,,Receiving Yards,16.5,2027-01-03T18:01:00Z
 DJ Moore,,Receiving Yards,53.5,2027-01-03T18:01:00Z
 DJ Moore,,Receptions,4.5,2027-01-03T18:01:00Z
 DK Metcalf,,Receiving Yards,45.5,2027-01-03T18:01:00Z
 DK Metcalf,,Receptions,3.5,2027-01-03T18:01:00Z
 Dak Prescott,,Passing Yards,271.5,2027-01-03T18:01:00Z
-Dalton Kincaid,,Receiving Yards,40.5,2027-01-03T18:01:00Z
+Dalton Kincaid,,Receiving Yards,39.5,2027-01-03T18:01:00Z
 Dalton Kincaid,,Receptions,3.5,2027-01-03T18:01:00Z
 Daniel Jones,,Passing Yards,224.5,2027-01-03T18:01:00Z
-Dawson Knox,,Receiving Yards,11.5,2027-01-03T18:01:00Z
+Dawson Knox,,Receiving Yards,10.5,2027-01-03T18:01:00Z
 Deion Burks,,Receiving Yards,0.5,2027-01-03T18:01:00Z
 Deion Burks,,Receptions,0.5,2027-01-03T18:01:00Z
 Denzel Boston,,Receiving Yards,40.5,2027-01-03T18:01:00Z
 Devaughn Vele,,Receiving Yards,25.5,2027-01-03T18:01:00Z
 Drake London,,Receiving Yards,73.5,2027-01-03T18:01:00Z
-Drew Allar,,Passing Yards,202.5,2027-01-03T18:01:00Z
+Drake London,,Receptions,5.5,2027-01-03T18:01:00Z
+Drew Allar,,Passing Yards,199.5,2027-01-03T18:01:00Z
 Dylan Sampson,,Receiving Yards,21.5,2027-01-03T18:01:00Z
 Emeka Egbuka,,Receiving Yards,42.5,2027-01-03T18:01:00Z
 Emeka Egbuka,,Receptions,3.5,2027-01-03T18:01:00Z
@@ -132,55 +132,54 @@ Germie Bernard,,Receiving Yards,31.5,2027-01-03T18:01:00Z
 Greg Dulcich,,Receiving Yards,22.5,2027-01-03T18:01:00Z
 Harold Fannin Jr.,,Receiving Yards,56.5,2027-01-03T18:01:00Z
 Harold Fannin Jr.,,Receptions,5.5,2027-01-03T18:01:00Z
-Isaiah Williams,,Receiving Yards,4.5,2027-01-03T18:01:00Z
+Isaiah Williams,,Receiving Yards,3.5,2027-01-03T18:01:00Z
 Jalen Coker,,Receiving Yards,43.5,2027-01-03T18:01:00Z
 James Cook III,,Receiving Yards,8.5,2027-01-03T18:01:00Z
-Jaxon Smith-Njigba,,Receiving Yards,107.5,2027-01-03T18:01:00Z
+Jaxon Smith-Njigba,,Receiving Yards,110.5,2027-01-03T18:01:00Z
 Jaxon Smith-Njigba,,Receptions,7.5,2027-01-03T18:01:00Z
-Jaylen Warren,,Receiving Yards,14.5,2027-01-03T18:01:00Z
+Jaylen Warren,,Receiving Yards,13.5,2027-01-03T18:01:00Z
 Jonathan Taylor,,Receiving Yards,19.5,2027-01-03T18:01:00Z
 Jonathon Brooks,,Receiving Yards,2.5,2027-01-03T18:01:00Z
 Jordan Addison,,Receiving Yards,45.5,2027-01-03T18:01:00Z
 Jordan Mason,,Receiving Yards,1.5,2027-01-03T18:01:00Z
 Jordyn Tyson,,Receiving Yards,44.5,2027-01-03T18:01:00Z
 Josh Allen,,Passing Yards,242.5,2027-01-03T18:01:00Z
-Josh Williams,,Receiving Yards,9.5,2027-01-03T18:01:00Z
+Josh Williams,,Receiving Yards,10.5,2027-01-03T18:01:00Z
 Justin Jefferson,,Receiving Yards,78.5,2027-01-03T18:01:00Z
 Juwan Johnson,,Receiving Yards,29.5,2027-01-03T18:01:00Z
 KC Concepcion Jr.,,Receiving Yards,44.5,2027-01-03T18:01:00Z
-KC Concepcion Jr.,,Receptions,3.5,2027-01-03T18:01:00Z
 Kenyon Sadiq,,Receiving Yards,15.5,2027-01-03T18:01:00Z
 Keon Coleman,,Receiving Yards,28.5,2027-01-03T18:01:00Z
 Kevin Coleman Jr.,,Receiving Yards,11.5,2027-01-03T18:01:00Z
-Khalil Shakir,,Receiving Yards,47.5,2027-01-03T18:01:00Z
+Kevin Coleman Jr.,,Receptions,1.5,2027-01-03T18:01:00Z
+Khalil Shakir,,Receiving Yards,57.5,2027-01-03T18:01:00Z
 Kirk Cousins,,Passing Yards,233.5,2027-01-03T18:01:00Z
-Konata Mumpfield,,Receiving Yards,47.5,2027-01-03T18:01:00Z
+Konata Mumpfield,,Receiving Yards,46.5,2027-01-03T18:01:00Z
 Konata Mumpfield,,Receptions,4.5,2027-01-03T18:01:00Z
-Kyle McCord,,Passing Yards,165.5,2027-01-03T18:01:00Z
-Kyle Pitts Sr.,,Receiving Yards,32.5,2027-01-03T18:01:00Z
+Kyle McCord,,Passing Yards,166.5,2027-01-03T18:01:00Z
+Kyle Pitts Sr.,,Receiving Yards,31.5,2027-01-03T18:01:00Z
 Kyle Pitts Sr.,,Receptions,3.5,2027-01-03T18:01:00Z
-Laquon Treadwell,,Receiving Yards,22.5,2027-01-03T18:01:00Z
+Laquon Treadwell,,Receiving Yards,23.5,2027-01-03T18:01:00Z
 Mason Taylor,,Receiving Yards,15.5,2027-01-03T18:01:00Z
-Matthew Stafford,,Passing Yards,213.5,2027-01-03T18:01:00Z
-Max Hurleman,,Receiving Yards,2.5,2027-01-03T18:01:00Z
-Max Hurleman,,Receptions,0.5,2027-01-03T18:01:00Z
-Michael Pittman Jr.,,Receiving Yards,6.5,2027-01-03T18:01:00Z
+Matthew Stafford,,Passing Yards,223.5,2027-01-03T18:01:00Z
+Max Hurleman,,Receiving Yards,3.5,2027-01-03T18:01:00Z
+Michael Pittman Jr.,,Receiving Yards,7.5,2027-01-03T18:01:00Z
 Noah Fant,,Receiving Yards,9.5,2027-01-03T18:01:00Z
 Ollie Gordon II,,Receiving Yards,13.5,2027-01-03T18:01:00Z
 Ollie Gordon II,,Receptions,2.5,2027-01-03T18:01:00Z
-Omar Cooper Jr.,,Receiving Yards,26.5,2027-01-03T18:01:00Z
-Quinshon Judkins,,Receiving Yards,6.5,2027-01-03T18:01:00Z
+Omar Cooper Jr.,,Receiving Yards,25.5,2027-01-03T18:01:00Z
+Quinshon Judkins,,Receiving Yards,7.5,2027-01-03T18:01:00Z
 Rashid Shaheed,,Receiving Yards,16.5,2027-01-03T18:01:00Z
 Rico Dowdle,,Receiving Yards,9.5,2027-01-03T18:01:00Z
-Roman Wilson,,Receiving Yards,7.5,2027-01-03T18:01:00Z
+Roman Wilson,,Receiving Yards,6.5,2027-01-03T18:01:00Z
 Sam Darnold,,Passing Attempts,28.5,2027-01-03T18:01:00Z
 Sam Darnold,,Passing Completions,19.5,2027-01-03T18:01:00Z
 Sam Darnold,,Passing TDs,1.5,2027-01-03T18:01:00Z
-Sam Darnold,,Passing Yards,219.5,2027-01-03T18:01:00Z
+Sam Darnold,,Passing Yards,220.5,2027-01-03T18:01:00Z
 Sean Tucker,,Receiving Yards,10.5,2027-01-03T18:01:00Z
 Shedeur Sanders,,Passing Yards,219.5,2027-01-03T18:01:00Z
 Spencer Rattler,,Passing TDs,1.5,2027-01-03T18:01:00Z
-Spencer Rattler,,Passing Yards,238.5,2027-01-03T18:01:00Z
+Spencer Rattler,,Passing Yards,237.5,2027-01-03T18:01:00Z
 T.J. Hockenson,,Receiving Yards,48.5,2027-01-03T18:01:00Z
 T.J. Hockenson,,Receptions,4.5,2027-01-03T18:01:00Z
 Ted Hurst III,,Receiving Yards,37.5,2027-01-03T18:01:00Z
@@ -189,65 +188,76 @@ Tetairoa McMillan,,Receiving Yards,70.5,2027-01-03T18:01:00Z
 Tetairoa McMillan,,Receptions,5.5,2027-01-03T18:01:00Z
 Tony Pollard,,Receiving Yards,17.5,2027-01-03T18:01:00Z
 Tony Pollard,,Receptions,3.5,2027-01-03T18:01:00Z
-Travis Etienne Jr.,,Receiving Yards,11.5,2027-01-03T18:01:00Z
+Travis Etienne Jr.,,Receiving Yards,10.5,2027-01-03T18:01:00Z
 Ty Johnson,,Receiving Yards,13.5,2027-01-03T18:01:00Z
 Tyler Higbee,,Receiving Yards,25.5,2027-01-03T18:01:00Z
 Tyler Higbee,,Receptions,2.5,2027-01-03T18:01:00Z
 Tyler Warren,,Receiving Yards,51.5,2027-01-03T18:01:00Z
+Tyler Warren,,Receptions,4.5,2027-01-03T18:01:00Z
 Will Kacmarek,,Receiving Yards,0.5,2027-01-03T18:01:00Z
 Will Kacmarek,,Receptions,0.5,2027-01-03T18:01:00Z
 Zach Charbonnet,,Receiving Yards,11.5,2027-01-03T18:01:00Z
 Zach Charbonnet,,Rushing Attempts,16.5,2027-01-03T18:01:00Z
 Ashton Jeanty,,Receiving Yards,36.5,2027-01-03T21:06:00Z
 Brock Bowers,,Receiving Yards,81.5,2027-01-03T21:06:00Z
+Fernando Mendoza,,Passing TDs,1.5,2027-01-03T21:06:00Z
 Fernando Mendoza,,Passing Yards,229.5,2027-01-03T21:06:00Z
 Harrison Wallace III,,Receiving Yards,50.5,2027-01-03T21:06:00Z
+Jalen Nailor,,Receiving Yards,14.5,2027-01-03T21:06:00Z
+Michael Mayer,,Receiving Yards,35.5,2027-01-03T21:06:00Z
+Michael Mayer,,Receptions,3.5,2027-01-03T21:06:00Z
+Tre Tucker,,Receiving Yards,28.5,2027-01-03T21:06:00Z
 Trey McBride,,Receiving Yards,60.5,2027-01-03T21:06:00Z
 Brock Purdy,,Passing Yards,255.5,2027-01-03T21:26:00Z
 Caleb Williams,,Passing Yards,249.5,2027-01-03T21:26:00Z
 Christian McCaffrey,,Receiving Yards,37.5,2027-01-03T21:26:00Z
 Colston Loveland,,Receiving Yards,38.5,2027-01-03T21:26:00Z
+Dallas Goedert,,Receiving Yards,25.5,2027-01-03T21:26:00Z
 DeVonta Smith,,Receiving Yards,56.5,2027-01-03T21:26:00Z
+George Kittle,,Receiving Yards,53.5,2027-01-03T21:26:00Z
+George Kittle,,Receptions,4.5,2027-01-03T21:26:00Z
+Kaelon Black,,Receptions,0.5,2027-01-03T21:26:00Z
 Luther Burden III,,Receiving Yards,50.5,2027-01-03T21:26:00Z
+Makai Lemon,,Receiving Yards,32.5,2027-01-03T21:26:00Z
 Rome Odunze,,Receiving Yards,64.5,2027-01-03T21:26:00Z
 Tanner McKee,,Passing Yards,181.5,2027-01-03T21:26:00Z
 Adam Trautman,,Receiving Yards,8.5,2027-01-04T01:21:00Z
 Bo Nix,,Passing Attempts,35.5,2027-01-04T01:21:00Z
 Bo Nix,,Passing Completions,22.5,2027-01-04T01:21:00Z
-Bo Nix,,Passing Yards,230.5,2027-01-04T01:21:00Z
-Courtland Sutton,,Receiving Yards,13.5,2027-01-04T01:21:00Z
-DeMario Douglas,,Receiving Yards,18.5,2027-01-04T01:21:00Z
-Eli Raridon,,Receiving Yards,23.5,2027-01-04T01:21:00Z
-Eli Raridon,,Receptions,2.5,2027-01-04T01:21:00Z
-Evan Engram,,Receiving Yards,11.5,2027-01-04T01:21:00Z
-Hunter Henry,,Receiving Yards,23.5,2027-01-04T01:21:00Z
-Hunter Henry,,Receptions,2.5,2027-01-04T01:21:00Z
-Jaylen Waddle,,Receiving Yards,37.5,2027-01-04T01:21:00Z
-Jaylen Waddle,,Receptions,3.5,2027-01-04T01:21:00Z
-Jonah Coleman,,Receiving Yards,9.5,2027-01-04T01:21:00Z
-Jonah Coleman,,Receptions,1.5,2027-01-04T01:21:00Z
-Mack Hollins,,Receiving Yards,27.5,2027-01-04T01:21:00Z
-Pat Bryant,,Receiving Yards,59.5,2027-01-04T01:21:00Z
-RJ Harvey,,Receiving Yards,33.5,2027-01-04T01:21:00Z
+Bo Nix,,Passing Yards,228.5,2027-01-04T01:21:00Z
+Courtland Sutton,,Receiving Yards,12.5,2027-01-04T01:21:00Z
+DeMario Douglas,,Receiving Yards,20.5,2027-01-04T01:21:00Z
+Eli Raridon,,Receiving Yards,18.5,2027-01-04T01:21:00Z
+Evan Engram,,Receiving Yards,10.5,2027-01-04T01:21:00Z
+Hunter Henry,,Receiving Yards,24.5,2027-01-04T01:21:00Z
+Jaylen Waddle,,Receiving Yards,36.5,2027-01-04T01:21:00Z
+Jonah Coleman,,Receiving Yards,10.5,2027-01-04T01:21:00Z
+Mack Hollins,,Receiving Yards,26.5,2027-01-04T01:21:00Z
+Mack Hollins,,Receptions,2.5,2027-01-04T01:21:00Z
+Pat Bryant,,Receiving Yards,58.5,2027-01-04T01:21:00Z
+RJ Harvey,,Receiving Yards,32.5,2027-01-04T01:21:00Z
 RJ Harvey,,Receptions,4.5,2027-01-04T01:21:00Z
+RJ Harvey,,Rushing Attempts,6.5,2027-01-04T01:21:00Z
 Rhamondre Stevenson,,Receiving Yards,21.5,2027-01-04T01:21:00Z
-Romeo Doubs,,Receiving Yards,25.5,2027-01-04T01:21:00Z
+Rhamondre Stevenson,,Receptions,3.5,2027-01-04T01:21:00Z
+Romeo Doubs,,Receiving Yards,21.5,2027-01-04T01:21:00Z
 Tommy DeVito,,Passing Attempts,26.5,2027-01-04T01:21:00Z
 Tommy DeVito,,Passing Completions,16.5,2027-01-04T01:21:00Z
-Tommy DeVito,,Passing Yards,173.5,2027-01-04T01:21:00Z
+Tommy DeVito,,Passing Yards,172.5,2027-01-04T01:21:00Z
 C.J. Stroud,,Passing Yards,240.5,2027-01-05T01:16:00Z
-Christian Watson,,Receiving Yards,73.5,2027-01-05T01:16:00Z
-Dalton Schultz,,Receiving Yards,22.5,2027-01-05T01:16:00Z
-Jonnu Smith,,Receiving Yards,23.5,2027-01-05T01:16:00Z
+Christian Watson,,Receiving Yards,67.5,2027-01-05T01:16:00Z
+Dalton Schultz,,Receiving Yards,24.5,2027-01-05T01:16:00Z
+Jonnu Smith,,Receiving Yards,24.5,2027-01-05T01:16:00Z
+Jonnu Smith,,Receptions,2.5,2027-01-05T01:16:00Z
+Jordan Love,,Passing TDs,1.5,2027-01-05T01:16:00Z
 Jordan Love,,Passing Yards,268.5,2027-01-05T01:16:00Z
 Josh Jacobs,,Receiving Yards,17.5,2027-01-05T01:16:00Z
-Marvin Harrison Jr.,,Receiving Yards,40.5,2027-01-05T01:16:00Z
-Marvin Harrison Jr.,,Receptions,3.5,2027-01-05T01:16:00Z
-Matthew Golden,,Receiving Yards,76.5,2027-01-05T01:16:00Z
-Matthew Golden,,Receptions,4.5,2027-01-05T01:16:00Z
-Nico Collins,,Receiving Yards,55.5,2027-01-05T01:16:00Z
+Marvin Harrison Jr.,,Receiving Yards,36.5,2027-01-05T01:16:00Z
+Marvin Harrison Jr.,,Receptions,4.0,2027-01-05T01:16:00Z
+Matthew Golden,,Receiving Yards,60.5,2027-01-05T01:16:00Z
+Nico Collins,,Receiving Yards,53.5,2027-01-05T01:16:00Z
 Nico Collins,,Receptions,4.5,2027-01-05T01:16:00Z
 Savion Williams,,Receiving Yards,39.5,2027-01-05T01:16:00Z
 Savion Williams,,Receptions,3.5,2027-01-05T01:16:00Z
-Woody Marks,,Receiving Yards,12.5,2027-01-05T01:16:00Z
+Woody Marks,,Receiving Yards,13.5,2027-01-05T01:16:00Z
 Woody Marks,,Receptions,2.5,2027-01-05T01:16:00Z
