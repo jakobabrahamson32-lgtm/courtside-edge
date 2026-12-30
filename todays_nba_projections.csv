@@ -13,7 +13,7 @@ Kevin Durant,HOU,10,ESPN recent games only,21.9,3.2,3.9,1.2,0.8,0.6,1.8,15.9,7.5
 Norman Powell,CHI,9,ESPN recent games only,21.3,1.9,1.6,2.6,0.7,0.3,1.8,16.1,7.0,5.7,4.8,23.2,22.9,3.4,24.8,1.0
 Karl-Anthony Towns,NYK,10,ESPN recent games only,20.7,13.5,3.4,1.2,0.7,0.7,2.5,11.6,7.1,5.9,5.3,34.2,24.1,16.9,37.6,1.4
 Joel Embiid,PHI,7,ESPN recent games only,20.3,8.4,3.7,0.6,1.3,0.9,2.9,13.6,6.1,8.1,7.4,28.7,24.0,12.1,32.4,2.1
-Immanuel Quickley,TOR,10,ESPN recent games only,19.4,4.0,6.9,2.2,1.1,0.0,2.2,14.8,5.8,6.3,5.6,23.4,26.3,10.9,30.3,1.1
+Immanuel Quickley,TOR,10,ESPN recent games only,19.4,4.0,6.9,2.2,1.1,0.0,2.2,14.7,5.8,6.3,5.6,23.4,26.3,10.9,30.3,1.1
 LeBron James,PHI,8,ESPN recent games only,19.0,6.4,6.4,3.0,1.2,0.4,2.5,13.0,7.0,3.1,2.0,25.4,25.4,12.8,31.8,1.6
 Lauri Markkanen,UTA,9,ESPN recent games only,18.9,5.6,1.7,3.6,0.8,0.7,1.4,13.0,5.8,4.3,3.8,24.4,20.6,7.2,26.1,1.4
 RJ Barrett,TOR,9,ESPN recent games only,18.7,5.2,4.0,1.2,0.7,0.1,3.3,16.1,7.1,5.2,3.2,23.9,22.7,9.2,27.9,0.8
@@ -97,7 +97,7 @@ Jordan Walsh,BOS,10,ESPN recent games only,6.8,3.3,0.8,1.4,0.3,0.3,0.4,4.8,2.4,0
 Khaman Maluach,PHO,10,ESPN recent games only,6.7,7.5,0.8,0.0,0.6,1.3,1.2,4.8,2.6,1.8,1.5,14.2,7.5,8.3,15.0,1.9
 Luka Garza,BOS,8,ESPN recent games only,6.6,2.2,1.4,1.1,0.1,0.6,0.1,4.5,2.5,1.0,0.5,8.9,8.0,3.6,10.2,0.8
 Noa Essengue,CHI,9,ESPN recent games only,6.4,2.6,0.4,0.7,0.8,0.2,1.0,5.7,2.3,1.6,1.1,9.0,6.9,3.0,9.4,1.0
-Jamal Shead,TOR,10,ESPN recent games only,6.4,1.9,4.5,0.5,0.9,0.2,1.8,6.3,2.0,2.2,1.9,8.3,10.9,6.4,12.8,1.1
+Jamal Shead,TOR,10,ESPN recent games only,6.4,1.9,4.5,0.5,0.9,0.2,1.8,6.4,2.0,2.2,1.9,8.3,10.9,6.4,12.8,1.1
 Georges Niang,GSW,10,ESPN recent games only,6.3,2.0,1.5,0.9,0.2,0.1,1.5,5.8,2.4,0.6,0.6,8.3,7.8,3.5,9.8,0.3
 Mitchell Robinson,BOS,10,ESPN recent games only,6.3,7.9,0.7,0.0,1.0,1.3,0.7,2.8,2.0,4.3,2.3,14.2,7.0,8.6,14.9,2.3
 Isaiah Collier,UTA,6,ESPN recent games only,6.3,1.8,3.3,0.8,0.2,0.0,0.7,3.2,2.2,2.0,1.2,8.2,9.7,5.2,11.5,0.2
@@ -107,7 +107,7 @@ Yves Missi,NO,10,ESPN recent games only,6.0,5.7,1.1,0.0,0.2,1.1,0.6,4.7,2.4,1.9,
 Bub Carrington,WSH,8,ESPN recent games only,6.0,1.9,1.1,1.8,0.4,0.1,0.9,3.9,1.9,0.6,0.5,7.9,7.1,3.0,9.0,0.5
 Tobe Awaka,CHI,1,ESPN recent games only,6.0,2.0,0.0,0.0,0.0,1.0,0.0,3.0,3.0,0.0,0.0,8.0,6.0,2.0,8.0,1.0
 Deandre Ayton,WSH,4,ESPN recent games only,6.0,5.8,0.8,0.0,0.0,0.8,1.0,3.8,3.0,0.5,0.0,11.8,6.8,6.5,12.5,0.8
-Bennedict Mathurin,NO,1,ESPN recent games only,6.0,1.0,1.0,1.0,0.0,1.0,0.0,4.0,2.0,2.0,1.0,7.0,7.0,2.0,8.0,1.0
+Bennedict Mathurin,NO,1,ESPN recent games only,6.0,1.0,1.0,1.0,0.0,1.0,0.0,5.0,2.0,2.0,1.0,7.0,7.0,2.0,8.0,1.0
 Gary Payton II,GSW,10,ESPN recent games only,5.9,3.9,2.2,0.3,1.1,0.0,1.0,5.9,2.8,0.0,0.0,9.8,8.1,6.1,12.0,1.1
 Jordan Hawkins,CHI,6,ESPN recent games only,5.5,1.0,1.3,0.7,0.7,0.0,0.3,5.3,2.2,0.5,0.5,6.5,6.8,2.3,7.8,0.7
 Miles McBride,NYK,3,ESPN recent games only,5.3,4.3,1.3,1.3,1.3,0.3,0.0,7.7,2.0,0.0,0.0,9.7,6.7,5.7,11.0,1.7
@@ -136,7 +136,7 @@ John Ukomadu,WSH,4,ESPN recent games only,4.0,4.0,0.5,0.5,1.0,0.8,0.8,2.5,1.2,1.
 Hugo Gonzalez,BOS,10,ESPN recent games only,4.0,2.6,0.4,0.5,0.3,0.4,0.5,3.8,1.3,1.3,0.9,6.6,4.4,3.0,7.0,0.7
 Dailyn Swain,CHI,5,ESPN recent games only,3.8,1.0,2.4,0.4,0.4,0.2,0.6,3.2,1.4,0.8,0.6,4.8,6.2,3.4,7.2,0.6
 Ron Harper Jr.,BOS,6,ESPN recent games only,3.8,1.0,0.7,1.2,0.5,0.0,0.0,2.7,1.3,0.0,0.0,4.8,4.5,1.7,5.5,0.5
-Herbert Jones,NO,10,ESPN recent games only,3.8,1.8,0.6,0.6,1.3,0.6,1.2,4.4,1.4,0.5,0.4,5.6,4.4,2.4,6.2,1.9
+Herbert Jones,NO,10,ESPN recent games only,3.8,1.8,0.6,0.6,1.3,0.6,1.2,4.3,1.4,0.5,0.4,5.6,4.4,2.4,6.2,1.9
 Oso Ighodaro,PHO,10,ESPN recent games only,3.7,4.4,2.1,0.0,0.8,0.9,1.0,3.6,1.8,0.4,0.1,8.1,5.8,6.5,10.2,1.7
 Jordan Clarkson,NYK,2,ESPN recent games only,3.5,2.0,1.0,0.5,0.0,0.0,0.5,3.0,1.5,0.0,0.0,5.5,4.5,3.0,6.5,0.0
 Malachi Smith,TOR,9,ESPN recent games only,3.4,1.0,0.7,0.4,0.9,0.1,0.0,2.9,1.2,0.7,0.6,4.4,4.1,1.7,5.1,1.0
